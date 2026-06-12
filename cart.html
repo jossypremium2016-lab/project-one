@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cart</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        .cart{
+            width: 30rem;
+            max-width: 95%;
+            height: 100vh;
+            background-color: #ffffff;
+            position: fixed;
+            top: 0;
+            right: 0;
+            border: 1px solid #e6e6e6;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+            overflow-y: auto;
+            padding-bottom: 96px;
+            z-index: 1000;
+        }
+
+        .cart hr{
+            margin-top: 0;
+            border: none;
+            border-top: 1px solid #eee;
+        }
+
+        .shopping-cart{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.25rem;
+            gap: 0.5rem;
+        }
+
+        .shopping-cart img{
+            width: 24px;
+            height: auto;
+        }
+
+        .shopping-cart span{
+            font-size: 1.25rem;
+            font-weight: 600;
+        }
+
+        .cart-image{
+            padding: 2rem 1rem;
+            text-align: center;
+        }
+
+        .cart-image svg{
+            width: 56px;
+            height: auto;
+            display: block;
+            margin: 0 auto 0.5rem;
+        }
+
+        .cart-image b{
+            display: block;
+            font-size: 1rem;
+            color: #222;
+            margin-top: 0.25rem;
+        }
+
+        .customer{
+            position: relative;
+            height: 64px;
+        }
+
+        .customer img{
+            width: 50px;
+            position: absolute;
+            bottom: 16px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        /* Responsive tweaks */
+        @media (max-width: 1024px) {
+            .cart{
+                width: 26rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .cart{
+                width: 100%;
+                left: 0;
+                right: 0;
+            }
+            .shopping-cart{
+                padding: 0.75rem 1rem;
+            }
+            .cart-image{
+                padding: 1.25rem 1rem;
+            }
+            .cart-image svg{
+                width: 48px;
+            }
+            .shopping-cart span{
+                font-size: 1rem;
+            }
+            .customer img{
+                width: 44px;
+                bottom: 12px;
+            }
+        }
+
+        @media (max-width: 420px) {
+            .shopping-cart span{
+                font-size: 0.95rem;
+            }
+            .cart-image b{
+                font-size: 0.95rem;
+            }
+        }
+        
+    </style>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="cart">
+        <div class="shopping-cart">
+            <span>Shopping Cart</span>
+            <img src="img/icon-close.svg" alt="">
+        </div>
+           <hr>
+           <div class="cart-image">
+    <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 16 16"><path fill="#000" d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .491.592l-1.5 8A.5.5 0 0 1 13 12H4a.5.5 0 0 1-.491-.408L2.01 3.607L1.61 2H.5a.5.5 0 0 1-.5-.5M3.102 4l1.313 7h8.17l1.313-7zM5 12a2 2 0 1 0 0 4a2 2 0 0 0 0-4m7 0a2 2 0 1 0 0 4a2 2 0 0 0 0-4m-7 1a1 1 0 1 1 0 2a1 1 0 0 1 0-2m7 0a1 1 0 1 1 0 2a1 1 0 0 1 0-2"/></svg><br>
+    <b>Your cart is empty</b>
+</div>
+<div class="customer">
+<img src="img/call.png" alt="">
+</div>
+
+    </div>
+    
+
+
+
+
+
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+</html>
