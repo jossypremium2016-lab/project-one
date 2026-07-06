@@ -1,0 +1,1038 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Your oraimo Account</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap 5.3.3 Stable -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Toastify CSS -->
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+    <style>
+        * {
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+            font-family: 'Outfit', sans-serif;
+        }
+
+        /* Safe CSS-based Marquee Animation to prevent browser crash */
+        .ticker-wrapper {
+            background-color: #212529;
+            overflow: hidden;
+            white-space: nowrap;
+            padding: 12px 0;
+            color: #fff;
+        }
+
+        .ticker-text {
+            display: inline-block;
+            padding-left: 100%;
+            animation: ticker 25s linear infinite;
+            font-size: 14px;
+        }
+
+        @keyframes ticker {
+            0% {
+                transform: translate3d(0, 0, 0);
+            }
+
+            100% {
+                transform: translate3d(-100%, 0, 0);
+            }
+        }
+
+        .navbar-nav {
+            margin-left: 0;
+        }
+
+        .register-head {
+            text-align: center;
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 40px;
+        }
+
+        .register-head button {
+            align-items: center;
+            padding: 10px 30px;
+            border: 1px solid #adadad;
+            background-color: #f9fef2;
+            max-width: 100%;
+            border-radius: 8px;
+        }
+
+        .register-head button span {
+            font-size: 14px;
+        }
+
+        .register-head button b {
+            font-size: 14px;
+            color: #82e872;
+        }
+
+        /* Container Layout */
+        .createAccount {
+            display: flex;
+            margin-top: -20px;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 40px;
+            background-color: #ffffff;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            border-bottom: 1px solid #f0f0f0;
+           
+        }
+
+        /* Heading Typography */
+        .createAccount h2 {
+            font-size: 22px;
+            font-weight: 700;
+            color: #000000;
+            margin-left: 250px;
+            letter-spacing: -0.3px;
+        }
+
+        /* Right-side button container */
+        .button-group {
+            display: flex;
+            gap: 16px;
+            margin-right: 200px;
+            /* Spacing between Google and Facebook buttons */
+        }
+
+        /* Button Base Styles */
+        .sign-button {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            background-color: #ffffff;
+            color: #000000;
+            border: 1px solid #e5e7eb;
+            /* Soft border matching the image */
+            border-radius: 6px;
+            padding: 10px 20px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.2s ease, border-color 0.2s ease;
+            white-space: nowrap;
+        }
+
+        /* Hover State for better UX */
+        .sign-button:hover {
+            background-color: #f9fafb;
+            border-color: #d1d5db;
+        }
+
+        /* Ensure SVGs scale cleanly inside the buttons */
+        .sign-button svg {
+            flex-shrink: 0;
+        }
+
+        /* Responsive Form Container */
+        .form-container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .form-section-title {
+            font-size: 20px;
+            font-weight: 600;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        .form-group-custom {
+            margin-bottom: 25px;
+        }
+
+        .form-group-custom span.required {
+            color: red;
+        }
+
+        .form-group-custom input {
+            width: 100%;
+            height: 65px;
+            border-radius: 15px;
+            border: 1px solid #adadad;
+            background-color: whitesmoke;
+            padding: 0 20px;
+            font-size: 16px;
+            outline: none;
+            transition: border-color 0.2s;
+        }
+
+        .form-group-custom input:focus {
+            border-color: #82e872;
+        }
+
+        /* Clean Inner-input Button Combination */
+        .verify-code-group {
+            display: flex;
+            position: relative;
+            align-items: center;
+        }
+
+        .verify-code-group input {
+            padding-right: 120px;
+        }
+
+        .verify-code-group button {
+            position: absolute;
+            right: 10px;
+            height: 45px;
+            padding: 0 25px;
+            border-radius: 10px;
+            border: 1px solid whitesmoke;
+            background-color: #adadad;
+            color: white;
+            font-size: 14px;
+        }
+
+        .check,
+        .check-password {
+            margin-top: 15px;
+            margin-bottom: 25px;
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+        }
+
+        .check input,
+        .check-password input {
+            width: 22px;
+            height: 22px;
+            flex-shrink: 0;
+            accent-color: #82e872;
+        }
+
+        .check span,
+        .check-password span {
+            font-size: 15px;
+            line-height: 22px;
+        }
+
+        /* Sticky Robot Icon Container Fixes */
+        .static-img-wrap {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 1000;
+        }
+
+        .static-img-wrap img {
+            width: 60px;
+            height: auto;
+            cursor: pointer;
+        }
+
+        .account-opening {
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        .account-opening button {
+            padding: 15px 120px;
+            background-color: black;
+            border: 1px solid black;
+            border-radius: 30px;
+            color: white;
+            font-size: 18px;
+            font-weight: 600;
+            width: auto;
+            max-width: 100%;
+        }
+
+        .account-opening p {
+            margin-top: 20px;
+            margin-bottom: 80px;
+        }
+
+        .account-opening a {
+            text-decoration: none;
+            color: black;
+            font-weight: 500;
+        }
+
+        /* Footer Layout Elements */
+        .foot-group {
+            margin-top: 1rem;
+        }
+
+        .site-footer {
+            background: #000;
+            color: #fff;
+            padding: 2rem 0 0;
+        }
+
+        .footer-top {
+            padding-bottom: 2rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .footer-top-main {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .footer-follow-us {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.9rem;
+        }
+
+        .footer-follow-us h4 {
+            margin: 0;
+            font-size: 0.95rem;
+            letter-spacing: 0.15em;
+            color: #fff;
+        }
+
+        .footer-follow-us a img {
+            max-height: 26px;
+            display: block;
+        }
+
+        .footer-app-desktop {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .footer-app-icon {
+            max-height: 44px;
+            display: block;
+        }
+
+        .footer-app-words {
+            min-width: 220px;
+        }
+
+        .footer-app-title,
+        .footer-app-content {
+            margin: 0;
+        }
+
+        .footer-app-title {
+            font-size: 0.95rem;
+            color: #fff;
+        }
+
+        .footer-app-content {
+            color: #999;
+            font-size: 0.88rem;
+        }
+
+        .footer-app-stores {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            flex-wrap: wrap;
+        }
+
+        .footer-app-stores a img {
+            height: 40px;
+            display: block;
+        }
+
+        .footer-head {
+            margin-top: 2rem;
+            text-align: center;
+            color: #fff;
+        }
+
+        .footer-head h2 {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 0.8rem;
+        }
+
+        .footer-head p {
+            font-size: 1rem;
+            font-weight: 300;
+            margin-bottom: 1.2rem;
+        }
+
+        .footer-head-input-group {
+            width: 100%;
+            max-width: 600px;
+            margin: 0 auto;
+            position: relative;
+            border: 1px solid #fff;
+            border-radius: 20px;
+            overflow: hidden;
+            background: transparent;
+        }
+
+        .footer-head-input {
+            width: 100%;
+            padding: 1.25rem 1.4rem;
+            padding-right: 5.5rem;
+            background: transparent;
+            border: none;
+            color: #fff;
+            font-size: 1rem;
+            font-weight: 600;
+            outline: none;
+        }
+
+        .footer-head-input::placeholder {
+            color: rgba(255, 255, 255, 0.75);
+        }
+
+        .footer-head-input-btn {
+            position: absolute;
+            right: 0;
+            top: 0;
+            height: 100%;
+            width: 5.5rem;
+            border: none;
+            background: #000;
+            border-left: 1px solid #fff;
+            border-radius: 0 20px 20px 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            color: #fff;
+            padding: 0;
+        }
+
+        .footer-head-input-btn svg {
+            width: 20px;
+            height: 20px;
+            fill: #fff;
+        }
+
+        .footer-head-note {
+            font-size: 0.9rem;
+            margin-top: 0.75rem;
+            color: #fff;
+        }
+
+        .footer-head-agree {
+            margin-top: 1rem;
+            color: #999;
+            font-size: 0.9rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 0.5rem;
+            align-items: center;
+        }
+
+        .footer-head-agree label {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: #999;
+            font-size: 0.9rem;
+        }
+
+        .footer-head-agree a {
+            color: #999;
+            text-decoration: none;
+        }
+
+        .footer-head-agree a:hover {
+            color: #fff;
+        }
+
+        .footer {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            justify-content: space-between;
+            padding: 2rem 0 0;
+        }
+
+        .foot-head-input-group {
+            width: 100%;
+            max-width: 600px;
+            margin: 0 auto;
+            position: relative;
+            border: 1px solid #fff;
+            border-radius: 20px;
+            overflow: hidden;
+            background: transparent;
+        }
+
+        .foot-head-input {
+            width: 100%;
+            padding: 1.25rem 1.4rem;
+            background: transparent;
+            border: none;
+            color: #fff;
+            font-size: 1rem;
+            font-weight: 600;
+            outline: none;
+        }
+
+        .foot-head-input::placeholder {
+            color: rgba(255, 255, 255, 0.75);
+        }
+
+        .foot-head-input-group svg {
+            position: absolute;
+            right: 0;
+            top: 0;
+            height: 100%;
+            padding: 0.9rem 1rem;
+            border-left: 1px solid #fff;
+            border-radius: 0 20px 20px 0;
+            background: #000;
+            pointer-events: none;
+        }
+
+        .footer {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            justify-content: space-between;
+            padding: 2rem 1rem 0;
+        }
+
+        .footer h3 {
+            color: #fff;
+            margin-bottom: 1rem;
+        }
+
+        .footer ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            line-height: 1.8;
+        }
+
+        .footer a {
+            color: #999;
+            text-decoration: none;
+            font-size: 0.95rem;
+        }
+
+        .footer a:hover {
+            color: #fff;
+        }
+
+        .copyright {
+            text-align: center;
+            color: #fff;
+            padding: 1rem 0 2rem;
+        }
+
+        .copyright img {
+            max-height: 32px;
+            margin-bottom: 0.5rem;
+        }
+
+        /* Responsive Breakpoints */
+        @media screen and (max-width: 768px) {
+            .register-head button {
+                padding: 10px 15px;
+            }
+
+            .account-opening button {
+                width: 100%;
+                padding: 15px 0;
+            }
+
+            .static-img-wrap {
+                bottom: 20px;
+                right: 20px;
+            }
+
+            .static-img-wrap img {
+                width: 50px;
+            }
+
+            .foot-head h2 {
+                font-size: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Crashing-safe Ticker Banner Area -->
+    <div class="ticker-wrapper">
+        <div class="ticker-text">
+            For COD orders exceeding 100,000 Naira, we will contact you for PREPAYMENT. Please be available to answer
+            our call. Thanks for your support.
+        </div>
+    </div>
+
+    <!-- Main Navigation Bar -->
+    <nav class="navbar navbar-expand-lg bg-dark navbar-dark py-3">
+        <div class="container-fluid px-md-5">
+            <a class="navbar-brand" href="landing.html"><img src="img/logo.png" alt="Oraimo Logo"
+                    style="max-height: 40px;"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active text-white" href="index.html">Daily Deals <img src="img/mark.png"
+                                alt="" width="16" class="ms-1"></a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-white" href="#" role="button"
+                            data-bs-toggle="dropdown">Products</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="power-bank.html">Power Bank</a></li>
+                            <li><a class="dropdown-item" href="#">Power Station</a></li>
+                            <li><a class="dropdown-item" href="wall-charger.html">Wall Chargers</a></li>
+                            <li><a class="dropdown-item" href="#">Car Chargers</a></li>
+                            <li><a class="dropdown-item" href="#">Cables</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-white" href="#" role="button"
+                            data-bs-toggle="dropdown">Hot and New</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Best Seller</a></li>
+                            <li><a class="dropdown-item" href="#">New Arrival</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-white" href="#" role="button"
+                            data-bs-toggle="dropdown">Supports</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Track orders</a></li>
+                            <li><a class="dropdown-item" href="#">Visit Carlcare</a></li>
+                            <li><a class="dropdown-item" href="#">Product Authentication</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <div class="d-flex align-items-center gap-4 mt-3 mt-lg-0">
+                    <a href="#" class="text-white"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22"
+                            viewBox="0 0 24 24">
+                            <path fill="#fff" fill-rule="evenodd"
+                                d="m16.622 15.172l4.244 4.244l-1.414 1.415l-4.24-4.24a7 7 0 1 1 1.41-1.42zM16 11a5 5 0 1 0-10 0a5 5 0 0 0 10 0" />
+                        </svg></a>
+                    <a href="cart.html" class="text-white"><svg xmlns="http://www.w3.org/2000/svg" width="20"
+                            height="20" viewBox="0 0 16 16">
+                            <path fill="#fff"
+                                d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .491.592l-1.5 8A.5.5 0 0 1 13 12H4a.5.5 0 0 1-.491-.408L2.01 3.607L1.61 2H.5a.5.5 0 0 1-.5-.5M3.102 4l1.313 7h8.17l1.313-7zM5 12a2 2 0 1 0 0 4a2 2 0 0 0 0-4" />
+                        </svg></a>
+                    <a href="loginpage.html" class="text-white"><svg xmlns="http://www.w3.org/2000/svg" width="22"
+                            height="22" viewBox="0 0 24 24">
+                            <path fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round"
+                                stroke-width="1.5"
+                                d="M5 20v-1a7 7 0 0 1 7-7v0a7 7 0 0 1 7 7v1m-7-8a4 4 0 1 0 0-8a4 4 0 0 0 0 8" />
+                        </svg></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header Section -->
+    <header class="register-head container px-3">
+        <button class="btn">
+            <img src="img/icon-gift (1).svg" alt="" class="me-2">
+            <span>Register & Subscribe for <b>600</b> Points Bonus!</span>
+        </button>
+    </header>
+    <div class="createAccount">
+    <h2>Create Your oraimo Account</h2>
+    
+    <div class="button-group">
+        <!-- Google Button (Moved first to match the image layout) -->
+        <div class="sign-google">
+            <button type="button" class="sign-button" onclick="signWithGoogle(event)">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 16 16">
+                    <g fill="none" fill-rule="evenodd" clip-rule="evenodd">
+                        <path fill="#f44336" d="M7.209 1.061c.725-.081 1.154-.081 1.933 0a6.57 6.57 0 0 1 3.65 1.82a100 100 0 0 0-1.986 1.93q-1.876-1.59-4.188-.734q-1.696.78-2.362 2.528a78 78 0 0 1-2.148-1.658a.26.26 0 0 0-.16-.027q1.683-3.245 5.26-3.86" opacity="0.987" />
+                        <path fill="#ffc107" d="M1.946 4.92q.085-.013.161.027a78 78 0 0 0 2.148 1.658A7.6 7.6 0 0 0 4.04 7.99q.037.678.215 1.331L2 11.116Q.527 8.038 1.946 4.92" opacity="0.997" />
+                        <path fill="#448aff" d="M12.685 13.29a26 26 0 0 0-2.202-1.74q1.15-.812 1.396-2.228H8.122V6.713q3.25-.027 6.497.055q.616 3.345-1.423 6.032a7 7 0 0 1-.51.49" opacity="0.999" />
+                        <path fill="#43a047" d="M4.255 9.322q1.23 3.057 4.51 2.854a3.94 3.94 0 0 0 1.718-.626q1.148.812 2.202 1.74a6.62 6.62 0 0 1-4.027 1.684a6.4 6.4 0 0 1-1.02 0Q3.82 14.524 2 11.116z" opacity="0.993" />
+                    </g>
+                </svg>
+                Sign in with Google
+            </button>
+        </div>
+
+        <!-- Facebook Button -->
+        <div class="sign-facebook">
+            <button type="button" class="sign-button" onclick="signinWithFacebook()">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 256 256">
+                    <path fill="#1877f2" d="M256 128C256 57.308 198.692 0 128 0S0 57.308 0 128c0 63.888 46.808 116.843 108 126.445V165H75.5v-37H108V99.8c0-32.08 19.11-49.8 48.348-49.8C170.352 50 185 52.5 185 52.5V84h-16.14C152.959 84 148 93.867 148 103.99V128h35.5l-5.675 37H148v89.445c61.192-9.602 108-62.556 108-126.445" />
+                    <path fill="#fff" d="m177.825 165l5.675-37H148v-24.01C148 93.866 152.959 84 168.86 84H185V52.5S170.352 50 156.347 50C127.11 50 108 67.72 108 99.8V128H75.5v37H108v89.445A129 129 0 0 0 128 256a129 129 0 0 0 20-1.555V165z" />
+                </svg>
+                Sign in with Facebook
+            </button>
+        </div>
+    </div>
+</div>
+
+    <!-- Form Interface Section -->
+    <main class="form-container">
+        <form action="#" method="POST">
+
+            <h4 class="form-section-title">Personal Information</h4>
+            <div class="row">
+                <div class="col-md-6 form-group-custom">
+                    <label class="fw-bold mb-2">First name <span class="required">*</span></label>
+                    <input id="firstName" type="text" required>
+                </div>
+                <div class="col-md-6 form-group-custom">
+                    <label class="fw-bold mb-2">Last name <span class="required">*</span></label>
+                    <input id="lastName" type="text" required>
+                </div>
+            </div>
+
+            <div class="check">
+                <input type="checkbox" id="subscribe" required>
+                <label for="subscribe"><span>Subscribe now and earn 500 points!</span></label>
+            </div>
+
+            <h4 class="form-section-title">Sign-in Information</h4>
+            <div class="row">
+                <div class="col-md-6 form-group-custom">
+                    <label class="fw-bold mb-2">Email Address <span class="required">*</span></label>
+                    <input id="email" type="email" required>
+                </div>
+                <div class="col-md-6 form-group-custom">
+                    <label class="fw-bold mb-2">Verify Code <span class="required">*</span></label>
+                    <div class="verify-code-group">
+                        <input type="number" required>
+                        <button onclick="obtainCode()" type="button">obtain</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-md-6 form-group-custom">
+                    <label class="fw-bold mb-2">Password <span class="required">*</span></label>
+                    <input id="pass" type="password" required>
+                </div>
+                <div class="col-md-6 form-group-custom">
+                    <label class="fw-bold mb-2">Confirm Password <span class="required">*</span></label>
+                    <input id="confirmPass" type="password" required>
+                </div>
+            </div>
+
+            <div class="check-password">
+                <input type="checkbox" id="terms" required>
+                <label for="terms">
+                    <span>I have read and agree to the oraimo Store
+                        <span style="color: #82e872; font-weight: 600; cursor: pointer;">Terms of use</span> and
+                        <span style="color: #82e872; font-weight: 600; cursor: pointer;">Privacy Policy!</span>
+                    </span>
+                </label>
+            </div>
+
+            <div class="account-opening">
+                <button type="button" onclick="handleLogin(event)">create an Account</button>
+                <p><a href="">Back</a></p>
+            </div>
+        </form>
+    </main>
+
+    <!-- Appended Robot Sticky Graphic Container -->
+    <div class="static-img-wrap"><a href=""><img src="img/icon-robot.svg" alt="Robot Helper"></a></div>
+
+    <!-- Responsive Footer Base Group -->
+    <div class="foot-group">
+        <footer class="site-footer">
+            <div class="container">
+                <div class="footer-top">
+                    <div class="footer-top-main">
+                        <div class="footer-follow-us">
+                            <h4>FOLLOW US</h4>
+                            <a href="#"><img src="img/icon-instagram-white (2).svg" alt="Instagram"></a>
+                            <a href="#"><img src="img/icon-facebook-white.svg" alt="Facebook"></a>
+                            <a href="#"><img src="img/icon-youtube-white.svg" alt="YouTube"></a>
+                            <a href="#"><img src="img/icon-twitter-white.svg" alt="Twitter"></a>
+                            <a href="#"><img src="img/icon-tiktok-white.svg" alt="TikTok"></a>
+                        </div>
+                        <div class="footer-app-desktop">
+                            <img src="img/app-store (1).svg" alt="App Store" class="footer-app-icon">
+                            <div class="footer-app-words">
+                                <p class="footer-app-title">Download oraimo store App</p>
+                                <p class="footer-app-content">Get access to app exclusive offer!</p>
+                            </div>
+                            <div class="footer-app-stores">
+                                <a href="#"><img src="img/google-play-white.svg" alt="Google Play"></a>
+                                <a href="#"><img src="img/app-store-white.svg" alt="App Store"></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="footer-head">
+                        <h2>Subscribe now and earn 500 points!</h2>
+                        <p>Get the Latest oraimo News and Giveaways</p>
+                        <div class="footer-head-input-group">
+                            <input type="email" class="footer-head-input" placeholder="Enter your email address"
+                                aria-label="Enter your email address">
+                            <button type="button" class="footer-head-input-btn" aria-label="Subscribe">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+                                    <path
+                                        d="M325.492 405.334c-5.176 36.184-36.295 64-73.91 64c-37.616 0-68.735-27.816-73.91-64ZM64 384l42.667-121.813v-48.853c0-94.294 66.773-170.667 149.333-170.667a138.7 138.7 0 0 1 33.067 6.187c69.12 15.786 116.266 89.813 116.266 170.666v42.667L448 384z"
+                                        fill="#fff" />
+                                </svg>
+                            </button>
+                        </div>
+                        <p class="footer-head-note">The field is required</p>
+                        <div class="footer-head-agree">
+                            <label for="agree"><input type="checkbox" id="agree"> I have read and agree to the oraimo
+                                Store</label>
+                            <a href="#">Terms of use</a>
+                            <span>and</span>
+                            <a href="#">Privacy Policy</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer row">
+                    <div class="row">
+                        <div class="col-12 col-md-3">
+                            <h3>Customer Service</h3>
+                            <ul>
+                                <li><a href="#">Service hours</a></li>
+                                <li><a href="#">Monday-Friday (Excluding public holidays)</a></li>
+                                <li><a href="#">9AM to 1PM</a></li>
+                                <li><a href="#">2PM to 5:30PM</a></li>
+                                <li><a href="#">Saturday 10AM to 12:30PM</a></li>
+                                <li><a href="#">Phone:</a></li>
+                                <li><a href="#">070004142999</a></li>
+                                <li><a href="#">Email</a></li>
+                                <li><a href="#">care.ng@oraimo.com</a></li>
+                                <li><a href="#">deliveryissue.ng@oraimo.com（First Choice for Logistics Issue）</a></li>
+                                <li><a href="#">WhatsApp</a></li>
+                                <li><a href="#">+234 916 459 8060/ +234 818 642 3337</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <h3>About oraimo</h3>
+                            <ul>
+                                <li><a href="#">About Us</a></li>
+                                <li><a href="#">Where To Buy</a></li>
+                                <li><a href="#">O Club</a></li>
+                                <li><a href="#">Explorer Point Program</a></li>
+                                <li><a href="#">Blogs</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <h3>Terms</h3>
+                            <ul>
+                                <li><a href="#">Warranty</a></li>
+                                <li><a href="#">Shipping and Delivery</a></li>
+                                <li><a href="#">Return & Refund Policy</a></li>
+                                <li><a href="#">Terms & Conditions</a></li>
+                                <li><a href="#">Privacy Policy</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <h3>Get Help</h3>
+                            <ul>
+                                <li><a href="#">Track Orders</a></li>
+                                <li><a href="#">Visit Carlcare</a></li>
+                                <li><a href="#">Contact us</a></li>
+                                <li><a href="#">Online Shopping Guide</a></li>
+                                <li><a href="#">Product Authentication</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="copyright mt-4">
+                        <p><img src="img/logo2.png" alt="oraimo logo"></p>
+                        <p>© 2013-2026 oraimo Copyright.</p>
+                    </div>
+        </footer>
+    </div>
+
+    <!-- Bootstrap JS Bundle link -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Toastify JS -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+
+    <!-- Firebase Initialization -->
+   <!-- Unified Script: Resolves Scope Issues & Binds Global Methods Safely -->
+<script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-app.js";
+    import { 
+        getAuth, 
+        createUserWithEmailAndPassword, 
+        signInWithPopup, 
+        GoogleAuthProvider, 
+        FacebookAuthProvider 
+    } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-auth.js";
+
+    // 1. Firebase Configuration
+    const firebaseConfig = {
+        apiKey: "AIzaSyCGX9Rp_JoJVS3gSst2FBbbwWlzVeBMMvc",
+        authDomain: "signup-17e5e.firebaseapp.com",
+        projectId: "signup-17e5e",
+        storageBucket: "signup-17e5e.firebasestorage.app",
+        messagingSenderId: "447705193423",
+        appId: "1:447705193423:web:19b6ebe7936e4a6a8350ba"
+    };
+
+    // 2. Initialize Firebase
+    const app = initializeApp(firebaseConfig);
+    const auth = getAuth();
+    const googleProvider = new GoogleAuthProvider();
+
+    // 3. Application Toast Utility
+    function toast(info, bgColor) {
+        console.log("Toast called:", info);
+        if (typeof Toastify !== 'undefined') {
+            Toastify({
+                text: info,
+                duration: 3000,
+                close: true,
+                gravity: "top",
+                position: "center",
+                stopOnFocus: true,
+                style: {
+                    background: bgColor || "linear-gradient(to right, #00b09b, #96c93d)",
+                    color: '#fff',
+                    fontSize: '1rem',
+                    borderRadius: '10px'
+                }
+            }).showToast();
+        } else {
+            alert(info);
+        }
+    }
+
+    // 4. Regular Email/Password Form Submission Handler
+    function handleLogin(event) {
+        event.preventDefault();
+        const firstName = document.getElementById('firstName').value.trim();
+        const lastName = document.getElementById('lastName').value.trim();
+        const email = document.getElementById("email").value.trim();
+        const password = document.getElementById("pass").value;
+        const confirmPassword = document.getElementById('confirmPass').value;
+        const term = document.getElementById('terms').checked;
+
+        if (!firstName || !lastName || !email || !password || !confirmPassword) {
+            toast('Please fill in all fields!', '#f44336');
+            retugrn;
+        }
+
+        if (password !== confirmPassword) {
+            toast('Passwords do not match!', '#f44336');
+            return;
+        }
+
+        if (!term) {
+            toast('Please accept the terms and conditions!', '#f44336');
+            return;
+        }
+
+        createUserWithEmailAndPassword(auth, email, password)
+            .then((userCredential) => {
+                toast('Account created successfully!', '#00b09b');
+                setTimeout(() => {
+                    window.location.href = "loginpage.html";
+                }, 1500);
+            })
+            .catch((error) => {
+                console.error("Error creating account:", error.code, error.message);
+                toast(error.message, '#f44336');
+            });
+    }
+
+    // 5. Google Authenticaton Flow (Fixed Scope)
+    const signWithGoogle = (event) => {
+        if (event) event.preventDefault();
+        signInWithPopup(auth, googleProvider)
+            .then((result) => {
+                toast('Signed in with Google successfully!', '#00b09b');
+                setTimeout(() => {
+                    window.location.href = 'dashboard.html';
+                }, 1500);
+            }).catch((error) => {
+                const errorCode = error.code;
+                const errorMessage = error.message;
+                console.error("Firebase Google Error Code:", errorCode);
+
+                let friendlyMessage = errorMessage;
+                switch (errorCode) {
+                    case 'auth/popup-closed-by-user':
+                        friendlyMessage = "Sign-in was cancelled because the login window was closed.";
+                        break;
+                    case 'auth/cancelled-popup-request':
+                        friendlyMessage = "Sign-in process was interrupted. Please try again.";
+                        break;
+                    case 'auth/popup-blocked':
+                        friendlyMessage = "The sign-in popup was blocked by your browser. Please enable popups.";
+                        break;
+                    case 'auth/network-request-failed':
+                        friendlyMessage = "Network connection lost. Please check your internet connection.";
+                        break;
+                    default:
+                        friendlyMessage = "Failed to sign in with Google. Please try again.";
+                        break;
+                }
+                toast(friendlyMessage, '#f44336');
+            });
+    };
+
+    // 6. Facebook Authentication Flow (Fixed Scope)
+    const signinWithFacebook = (event) => {
+        if (event) event.preventDefault();
+        const facebookProvider = new FacebookAuthProvider();
+
+        signInWithPopup(auth, facebookProvider)
+            .then((result) => {
+                toast('Signed in with Facebook successfully!', '#00b09b');
+                setTimeout(() => {
+                    window.location.href = 'dashboard.htm';
+                }, 1500);
+            })
+            .catch((error) => {
+                const errorCode = error.code;
+                const errorMessage = error.message;
+                console.error(`Firebase Auth Error [${errorCode}]:`, errorMessage);
+
+                let userMessage = "Something went wrong. Please try again.";
+                switch (errorCode) {
+                    case 'auth/account-exists-with-different-credential':
+                        userMessage = "An account already exists with this email. Please sign in using your original method (e.g., Google).";
+                        break;
+                    case 'auth/popup-closed-by-user':
+                        userMessage = "Login window closed before completion. Please try again.";
+                        break;
+                    case 'auth/cancelled-popup-request':
+                        userMessage = "Please wait a moment before clicking sign-in again.";
+                        break;
+                    case 'auth/operation-not-allowed':
+                        userMessage = "Facebook login is currently disabled. Please contact support.";
+                        break;
+                    case 'auth/network-request-failed':
+                        userMessage = "Network error. Please check your internet connection.";
+                        break;
+                    default:
+                        userMessage = errorMessage;
+                }
+                toast(userMessage, '#f44336');
+            });
+    };
+
+    function obtainCode() {
+        toast('Verification code sent to your email!', '#00b09b');
+    }
+
+    // 7. Explicitly mount functions globally so HTML onclick elements can reach them
+    window.handleLogin = handleLogin;
+    window.signWithGoogle = signWithGoogle;
+    window.signinWithFacebook = signinWithFacebook;
+    window.obtainCode = obtainCode;
+</script>
+</body>
+
+</html>

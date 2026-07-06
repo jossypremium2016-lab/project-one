@@ -2,591 +2,985 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login Page</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
-    <style>
-        * {
-            margin: 0px;
-            padding: 0px;
-            box-sizing: border-box;
-            font-family: "Outfit", sans-serif;
-        }
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Page</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+  <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Outfit", sans-serif;
+    }
 
-        .navbar-nav {
-            margin-left: 200px;
-        }
-        .login-background{
-            position: relative;
-        }
-        .login-background img{
-            width: 100%;
-            height: 60rem;
-        }
-        .login-form{
-            width: 60rem;
-            height: 45rem;
-            margin-top: -830px;
-            margin-left: 300px;
-            border: 1px solid black;
-            border-radius: 30px;
-            background-color: white;
-            position: absolute;
-          
-        }
-        .login-page{
-            margin-left: -50px;
-            margin-right: 10px;
-        }
-        .login-page h1 {
-            margin-left: 320px;
-            font-size: 32px;
-            font-weight: 600;
-            margin-top: 70px;
+    body {
+      background: #fff;
+      color: #151515;
+    }
 
-        }
+    .header-marquee {
+      background: #000;
+      color: #fff;
+      text-align: center;
+      padding: 0.9rem 1rem;
+      font-size: 0.95rem;
+    }
 
-        .login-page p {
-            margin-left: 260px;
-            margin-top: 70px;
-        }
+    .navbar {
+      background: #000;
+      padding: 0.65rem 0;
+    }
 
-        .login-page hr {
-            margin-left: 260px;
-            margin-right: 220px;
-        }
+    .navbar-brand img {
+      max-height: 46px;
+    }
 
-        .login-page span {
-            margin-left: 250px;
-        }
+    .navbar-nav {
+      margin-left: 2rem;
+    }
 
-        .btn-login {
-            margin-left: 24%;
-            margin-top: 50px;
+    .navbar-nav .nav-link {
+      color: #fff;
+      padding: 0.35rem 0.65rem;
+      font-weight: 500;
+    }
 
-        }
+    .navbar-nav .nav-link:hover,
+    .navbar-nav .nav-link.active {
+      color: #f8f8f8;
+    }
 
-        .btn-login button {
-            padding: 13px 280px;
-            background-color: black;
-            border-radius: 30px;
-            margin-bottom: 18px;
-        }
+    .user-cart {
+      gap: 1rem;
+    }
 
-        .btn-login button a {
-            text-decoration: none;
-            color: white;
-        }
+    .user-cart a {
+      color: #fff;
+      text-decoration: none;
+    }
 
-        .btn-login span {
-            margin-left: 10px;
-        }
+    .login-background {
+      position: relative;
+    }
 
-        .gifts {
-            display: flex;
-            margin-top: -25px;
-            margin-bottom: 70px;
+    .login-background img {
+      width: 100%;
+      height: auto;
+      max-height: 630px;
+      object-fit: cover;
+      display: block;
+    }
 
-        }
+    .login-form {
+      max-width: 720px;
+      width: min(95%, 720px);
+      margin: calc(-86vh) auto 2rem;
+      padding: 2rem;
+      background-color: #fff;
+      border-radius: 30px;
+      border: 1px solid rgba(0, 0, 0, 0.08);
+      box-shadow: 0 26px 60px rgba(0, 0, 0, 0.14);
+      position: relative;
+      z-index: 2;
+      transform: translateX(8%);
+      max-height: calc(100vh - 120px);
+      overflow: auto;
+    }
 
-        .gifts img {
-            margin-left: 260px;
-            position: relative;
+    .login-page h1 {
+      font-size: 2.1rem;
+      font-weight: 700;
+      margin-bottom: 2rem;
+      color: #111;
+    }
 
-        }
+    .login-page p.label-text {
+      margin-bottom: 0.75rem;
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: #202020;
+    }
 
-        .gifts span {
-            position: absolute;
-            margin-left: 290px;
-            color: #82E600;
-        }
+    .login-page input {
+      width: 100%;
+      padding: 1rem 1rem;
+      border: 1px solid #d7d7d7;
+      border-radius: 20px;
+      font-size: 1rem;
+      color: #222;
+      outline: none;
+    }
 
-        .sign-facebook {
-            margin-left: 24%;
+    .login-page input:focus {
+      border-color: #000;
+      box-shadow: 0 0 0 0.15rem rgba(0, 0, 0, 0.08);
+    }
 
-        }
+    .login-page hr {
+      margin: 1.5rem 0;
+      border: none;
+      height: 1px;
+      background: #e7e7e7;
+    }
 
-        .sign-facebook button {
-            padding: 5px 300px;
-            border: 1px solid navajowhite;
-            border-color: none;
-            border-radius: 30px;
-            margin-bottom: 18px;
-            background-color: #f8f8f8
-        }
+    .login-page .info-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      margin-bottom: 1.75rem;
+      color: #333;
+      font-size: 0.96rem;
+    }
 
-        .sign-facebook svg {
-            margin-left: -540px;
-            position: relative;
-        }
+    .login-page .info-row a {
+      color: #000;
+      text-decoration: none;
+      font-weight: 600;
+    }
 
-        .sign-facebook span {
-            position: absolute;
-            margin-left: 150px;
-          
-        }
-         .sign-google {
-            margin-left: 24%;
+    .btn-login {
+      margin-bottom: 1.5rem;
+    }
 
-        }
+    .btn-login button {
+      width: 100%;
+      padding: 1rem 1.3rem;
+      background-color: #000;
+      color: #fff;
+      border: none;
+      border-radius: 30px;
+      font-size: 1rem;
+      font-weight: 700;
+    }
 
-        .sign-google button {
-            padding: 5px 300px;
-            border: 1px solid navajowhite;
-            border-color: none;
-            border-radius: 30px;
-            margin-bottom: 18px;
-            background-color: #f8f8f8
-        }
+    .btn-login button a {
+      color: inherit;
+      text-decoration: none;
+    }
 
-        .sign-google svg {
-            margin-left: -540px;
-            position: relative;
-        }
+    .gifts {
+      display: flex;
+      align-items: center;
+      gap: 0.9rem;
+      margin-bottom: 1.5rem;
+      color: #82e600;
+      font-weight: 700;
+    }
 
-        .sign-google span {
-            position: absolute;
-            margin-left: 150px;
-    
-        }
-        .foot-group{
-            margin-top: -50px;
-        }
-         #download {
-            font-size: 22px;
-        }
+    .sign-button {
+      width: 100%;
+      background: #f8f8f8;
+      border: 1px solid #e6e6e6;
+      border-radius: 30px;
+      padding: 0.95rem 1.2rem;
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      color: #2d2d2d;
+      font-weight: 600;
+      text-align: left;
+    }
 
-        #access {
-            margin-top:  -18px;
-        }
+    .sign-button svg {
+      flex-shrink: 0;
+    }
 
-        .download-app li {
-            list-style: none;
-        }
-        .foot-head {
-            display: block;
-            justify-content: space-between;
-            color: white;
-            text-align: center;
-            margin-top: 50px;
-        }
+    .sign-facebook,
+    .sign-google {
+      margin-bottom: 1rem;
+    }
 
-        .foot-head h2 {
-            font-size: 33px;
-            font-weight: 600;
-        }
+    .foot-group {
+      margin-top: 1rem;
+    }
 
-        .foot-head p {
-            font-size: 20px;
-            font-weight: 300;
-        }
+    .site-footer {
+      background: #000;
+      color: #fff;
+      padding: 2rem 0 0;
+    }
 
-        .foot-head button {
-            padding: 25px 260px;
-            position: relative;
-            border: 1px solid white;
-            border-radius: 20px;
+    .footer-top {
+      padding-bottom: 2rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
 
-        }
+    .footer-top-main {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
 
-        .foot-head button span {
-            position: absolute;
-            margin-left: -240px;
-            font-weight: 150;
-            margin-top: -15px;
+    .footer-follow-us {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+    }
 
+    .footer-follow-us h4 {
+      margin: 0;
+      font-size: 0.95rem;
+      letter-spacing: 0.15em;
+      color: #fff;
+    }
 
-        }
+    .footer-follow-us a img {
+      max-height: 26px;
+      display: block;
+    }
 
-        .foot-head button svg {
-            position: absolute;
-            margin-left: 210px;
-            margin-top: -25px;
-            border: 1px solid white;
-            background-color: black;
-            border-radius: 0 20px 20px 0;
+    .footer-app-desktop {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
 
+    .footer-app-icon {
+      max-height: 44px;
+      display: block;
+    }
 
-        }
-         .footer {
-            display: flex;
-            justify-content: space-between;
-            padding: 20px 10px;
-        }
+    .footer-app-words {
+      min-width: 220px;
+    }
 
-        .footer h3 {
-            color: white;
-        }
+    .footer-app-title,
+    .footer-app-content {
+      margin: 0;
+    }
 
-        .foot-1 {
-            display: block;
-            position: relative;
-            margin-left: 35px;
+    .footer-app-title {
+      font-size: 0.95rem;
+      color: #fff;
+    }
 
-        }
+    .footer-app-content {
+      color: #999;
+      font-size: 0.88rem;
+    }
 
-        .foot-1 li a {
-            color: #999999;
-            ;
-            text-decoration: none;
-            font-size: 14px;
-            font-weight: 400;
-            font-family: sans-serif;
-        }
+    .footer-app-stores {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
 
-        .foot-1 li {
-            list-style: none;
-            padding: 10px
-        }
+    .footer-app-stores a img {
+      height: 40px;
+      display: block;
+    }
 
-        .foot-2 {
-            display: block;
-            position: absolute;
-            margin-left: 400px;
+    .footer-head {
+      margin-top: 2rem;
+      text-align: center;
+      color: #fff;
+    }
 
+    .footer-head h2 {
+      font-size: 2rem;
+      font-weight: 700;
+      margin-bottom: 0.8rem;
+    }
 
-        }
+    .footer-head p {
+      font-size: 1rem;
+      font-weight: 300;
+      margin-bottom: 1.2rem;
+    }
 
-        .foot-2 li a {
-            color: #999999;
-            ;
-            text-decoration: none;
-            font-size: 14px;
-            font-weight: 400;
-            font-family: sans-serif;
-        }
+    .footer-head-input-group {
+      width: 100%;
+      max-width: 600px;
+      margin: 0 auto;
+      position: relative;
+      border: 1px solid #fff;
+      border-radius: 20px;
+      overflow: hidden;
+      background: transparent;
+    }
 
-        .foot-2 li {
-            list-style: none;
-            padding: 10px
-        }
+    .footer-head-input {
+      width: 100%;
+      padding: 1.25rem 1.4rem;
+      padding-right: 5.5rem;
+      background: transparent;
+      border: none;
+      color: #fff;
+      font-size: 1rem;
+      font-weight: 600;
+      outline: none;
+    }
 
-        .foot-3 {
-            display: block;
-            position: absolute;
-            margin-left: 700px;
+    .footer-head-input::placeholder {
+      color: rgba(255, 255, 255, 0.75);
+    }
 
+    .footer-head-input-btn {
+      position: absolute;
+      right: 0;
+      top: 0;
+      height: 100%;
+      width: 5.5rem;
+      border: none;
+      background: #000;
+      border-left: 1px solid #fff;
+      border-radius: 0 20px 20px 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      color: #fff;
+      padding: 0;
+    }
 
-        }
+    .footer-head-input-btn svg {
+      width: 20px;
+      height: 20px;
+      fill: #fff;
+    }
 
-        .foot-3 li a {
-            color:
-                #999999;
-            text-decoration: none;
-            font-size: 14px;
-            font-weight: 400;
-            font-family: sans-serif;
-        }
+    .footer-head-note {
+      font-size: 0.9rem;
+      margin-top: 0.75rem;
+      color: #fff;
+    }
 
-        .foot-3 li {
-            list-style: none;
-            padding: 10px
-        }
+    .footer-head-agree {
+      margin-top: 1rem;
+      color: #999;
+      font-size: 0.9rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.5rem;
+      align-items: center;
+    }
 
-        .foot-4 {
-            display: block;
-            position: absolute;
-            margin-left: 1000px;
+    .footer-head-agree label {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: #999;
+      font-size: 0.9rem;
+    }
 
-        }
+    .footer-head-agree a {
+      color: #999;
+      text-decoration: none;
+    }
 
-        .foot-4 li a {
-            color: #999999;
-            text-decoration: none;
-            font-size: 14px;
-            font-weight: 400;
-            font-family: sans-serif;
-        }
+    .footer-head-agree a:hover {
+      color: #fff;
+    }
 
-        .foot-4 li {
-            list-style: none;
-            padding: 10px
-        }
+    .footer {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      justify-content: space-between;
+      padding: 2rem 0 0;
+    }
 
-        .copyright {
-            text-align: center;
-        }
-         #logo {
-            color: white;
-        }
+    .foot-head-input-group {
+      width: 100%;
+      max-width: 600px;
+      margin: 0 auto;
+      position: relative;
+      border: 1px solid #fff;
+      border-radius: 20px;
+      overflow: hidden;
+      background: transparent;
+    }
 
-        #copy {
-            color: white;
-        }
+    .foot-head-input {
+      width: 100%;
+      padding: 1.25rem 1.4rem;
+      background: transparent;
+      border: none;
+      color: #fff;
+      font-size: 1rem;
+      font-weight: 600;
+      outline: none;
+    }
 
-        
-    </style>
+    .foot-head-input::placeholder {
+      color: rgba(255, 255, 255, 0.75);
+    }
+
+    .foot-head-input-group svg {
+      position: absolute;
+      right: 0;
+      top: 0;
+      height: 100%;
+      padding: 0.9rem 1rem;
+      border-left: 1px solid #fff;
+      border-radius: 0 20px 20px 0;
+      background: #000;
+      pointer-events: none;
+    }
+
+    .footer {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      justify-content: space-between;
+      padding: 2rem 1rem 0;
+    }
+
+    .footer h3 {
+      color: #fff;
+      margin-bottom: 1rem;
+    }
+
+    .footer ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      line-height: 1.8;
+    }
+
+    .footer a {
+      color: #999;
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+
+    .footer a:hover {
+      color: #fff;
+    }
+
+    .copyright {
+      text-align: center;
+      color: #fff;
+      padding: 1rem 0 2rem;
+    }
+
+    .copyright img {
+      max-height: 32px;
+      margin-bottom: 0.5rem;
+    }
+
+    @media (max-width: 1199px) {
+      .navbar-nav {
+        margin-left: 0;
+      }
+
+      .login-form {
+        margin: calc(-26vh) auto 2rem;
+        transform: translateX(6%);
+      }
+    }
+
+    @media (max-width: 991px) {
+      .login-form {
+        margin: calc(-20vh) auto 1.5rem;
+        padding: 1.5rem;
+        transform: translateX(4%);
+      }
+
+      .footer {
+        padding: 1.5rem 1rem 0;
+      }
+    }
+
+    @media (max-width: 767px) {
+      .login-form {
+        margin: calc(-8vh) auto 1rem;
+        padding: 1.25rem;
+        transform: translateX(0);
+      }
+
+      .login-page h1 {
+        font-size: 1.75rem;
+      }
+
+      .login-page .info-row {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .foot-head h2 {
+        font-size: 1.75rem;
+      }
+
+      .footer {
+        flex-direction: column;
+        align-items: stretch;
+      }
+    }
+  </style>
 </head>
 
 <body>
-    <div class="header-marquee bg-dark position-relative text-white p-3">
-        <marquee behavior="" direction="">For COD orders exceeding 100,000 Naira, we will contact you for PREPAYMENT.
-            Please be available to answer our call. Thanks for your support.</marquee>
-    </div>
-    <nav class="navbar navbar-expand-lg bg-dark">
-        <div class="container-fluid ms-5">
-            <a class="navbar-brand" href="landing.html"><img src="img/logo.png" alt=""></a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
-                aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNavDropdown">
-                <ul class="navbar-nav">
-                    <li class="nav-item">
-                        <a class="nav-link active text-white" aria-current="page" href="index.html">Daily Deals
-                            <img src="img/mark.png" alt="" width="12%">
-                        </a>
-                    </li>
-                    <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown"
-                            aria-expanded="false">
-                            Products
-                        </a>
-                        <ul class="dropdown-menu">
-                            <p><a href="">Power</a></p>
-                            <hr>
-                            <li><a class="dropdown-item" href="power-bank.html">Power Bank</a></li>
-                            <li><a class="dropdown-item" href="#">Power Station</a></li>
-                            <li><a class="dropdown-item" href="wall-charger.html">Wall Charges</a></li>
-                            <li><a class="dropdown-item" href="#">Car Charges</a></li>
-                            <li><a class="dropdown-item" href="#">Cables</a></li>
-                        </ul>
-
-                    </li>
-                    <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown"
-                            aria-expanded="false">
-                            Hot and New
-                        </a>
-                        <ul class="dropdown-menu text-white">
-                            <p><a href="">Power</a></p>
-                            <li><a class="dropdown-item" href="#">Best Seller</a></li>
-                            <li><a class="dropdown-item" href="#">New Arrival</a></li>
-                        </ul>
-                    </li>
-
-                    <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown"
-                            aria-expanded="false">
-                            Supports
-                        </a>
-                        <ul class="dropdown-menu">
-                            <li><a class="dropdown-item" href="#">Track orders</a>
-                                <img src="img/s1.png" alt="" width="40%" height="80%">
-                            </li>
-                            <li><a class="dropdown-item mt-1" href="#">visit Carlcare</a>
-                                <img src="img/icon-carlcare-service-d-7.svg" alt="">
-                            </li>
-                            <li><a class="dropdown-item" href="#">Product Authetication</a>
-                                <img src="img/scanhere.jpg" alt="" width="90%">
-                        </ul>
-                    </li>
-                    <li>
-                        <div class="user-cart d-flex" style="margin-left: 200px; gap: 20px;">
-                            <div class="app">
-                                <ul>
-                                    <a class="nav-link dropdown-toggle text-white" href="register.html" role="button"
-                                        data-bs-toggle="dropdown" aria-expanded="false"><img src="img/icon-app.svg"
-                                            alt="">
-
-                                    </a>
-                                    <ul class="dropdown-menu d-flex">
-                            <li><a class="dropdown-item" href="#"><img src="img/download-app-qrcode.jpg" alt="" style="width: 100px; height: 100px;">
-                            </a>
-                            </li>
-                             <li><a class="dropdown-item" href="#"><img src="img/google-play-black.svg" alt="" style="width: 100px;">
-                            </a>
-                             <li><a class="dropdown-item" href="#"><img src="img/app-store-black.svg" alt="" style="width: 100px;">
-                            </a>
-                                </ul>
-                            </div>
-                            <div class="search">
-                                <ul>
-                                    <li><a href=""><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
-                                                viewBox="0 0 24 24">
-                                                <path fill="#fff" fill-rule="evenodd"
-                                                    d="m16.622 15.172l4.244 4.244l-1.414 1.415l-4.24-4.24a7 7 0 1 1 1.41-1.42zM16 11a5 5 0 1 0-10 0a5 5 0 0 0 10 0" />
-                                            </svg></a></li>
-                                </ul>
-                            </div>
-
-                            <div class="cart">
-                                <ul>
-                                    <li><a href="cart.html"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
-                                                viewBox="0 0 16 16">
-                                                <path fill="#fff"
-                                                    d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .491.592l-1.5 8A.5.5 0 0 1 13 12H4a.5.5 0 0 1-.491-.408L2.01 3.607L1.61 2H.5a.5.5 0 0 1-.5-.5M3.102 4l1.313 7h8.17l1.313-7zM5 12a2 2 0 1 0 0 4a2 2 0 0 0 0-4m7 0a2 2 0 1 0 0 4a2 2 0 0 0 0-4m-7 1a1 1 0 1 1 0 2a1 1 0 0 1 0-2m7 0a1 1 0 1 1 0 2a1 1 0 0 1 0-2" />
-                                            </svg></a>
-                                    </li>
-                                </ul>
-                            </div>
-                            <div class="user-icon">
-                                <ul>
-                                    <li><a href="loginpage.html"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
-                                                viewBox="0 0 24 24">
-                                                <path fill="none" stroke="#fff" stroke-linecap="round"
-                                                    stroke-linejoin="round" stroke-width="1.5"
-                                                    d="M5 20v-1a7 7 0 0 1 7-7v0a7 7 0 0 1 7 7v1m-7-8a4 4 0 1 0 0-8a4 4 0 0 0 0 8" />
-                                            </svg></a>
-                                    </li>
-                                </ul>
-                            </div>
-                        </div>
-            </div>
-            </li>
-
-
+  <div class="header-marquee bg-dark position-relative text-white p-3">
+    <marquee behavior="" direction="">For COD orders exceeding 100,000 Naira, we will contact you for PREPAYMENT. Please
+      be available to answer our call. Thanks for your support.</marquee>
+  </div>
+  <nav class="navbar navbar-expand-lg bg-dark navbar-dark">
+    <div class="container-fluid ms-5">
+      <a class="navbar-brand" href="landing.html"><img src="img/logo.png" alt="oraimo logo"></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+        aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNavDropdown">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link active text-white" aria-current="page" href="index.html">Daily Deals <img
+                src="img/mark.png" alt="mark" width="12%"></a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">Products</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Power</a></li>
+              <li>
+                <hr class="dropdown-divider">
+              </li>
+              <li><a class="dropdown-item" href="power-bank.html">Power Bank</a></li>
+              <li><a class="dropdown-item" href="#">Power Station</a></li>
+              <li><a class="dropdown-item" href="wall-charger.html">Wall Charges</a></li>
+              <li><a class="dropdown-item" href="#">Car Charges</a></li>
+              <li><a class="dropdown-item" href="#">Cables</a></li>
             </ul>
-
-
-
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">Hot and New</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Best Seller</a></li>
+              <li><a class="dropdown-item" href="#">New Arrival</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">Supports</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Track orders</a></li>
+              <li><a class="dropdown-item mt-1" href="#">visit Carlcare</a></li>
+              <li><a class="dropdown-item" href="#">Product Authentication</a></li>
+            </ul>
+          </li>
+        </ul>
+        <div class="user-cart d-flex ms-auto align-items-center">
+          <div class="app dropdown">
+            <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false"><img src="img/icon-app.svg" alt="app icon"></a>
+            <ul class="dropdown-menu p-2">
+              <li><a class="dropdown-item" href="#"><img src="img/download-app-qrcode.jpg" alt="qrcode"
+                    style="width: 100px; height: 100px;"></a></li>
+              <li><a class="dropdown-item" href="#"><img src="img/google-play-black.svg" alt="google play"
+                    style="width: 100px;"></a></li>
+              <li><a class="dropdown-item" href="#"><img src="img/app-store-black.svg" alt="app store"
+                    style="width: 100px;"></a></li>
+            </ul>
+          </div>
+          <div class="search">
+            <a class="nav-link text-white" href="#"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                viewBox="0 0 24 24">
+                <path fill="#fff" fill-rule="evenodd"
+                  d="m16.622 15.172l4.244 4.244l-1.414 1.415l-4.24-4.24a7 7 0 1 1 1.41-1.42zM16 11a5 5 0 1 0-10 0a5 5 0 0 0 10 0" />
+              </svg></a>
+          </div>
+          <div class="cart">
+            <a class="nav-link text-white" href="cart.html"><svg xmlns="http://www.w3.org/2000/svg" width="16"
+                height="16" viewBox="0 0 16 16">
+                <path fill="#fff"
+                  d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .491.592l-1.5 8A.5.5 0 0 1 13 12H4a.5.5 0 0 1-.491-.408L2.01 3.607L1.61 2H.5a.5.5 0 0 1-.5-.5M3.102 4l1.313 7h8.17l1.313-7zM5 12a2 2 0 1 0 0 4a2 2 0 0 0 0-4m7 0a2 2 0 1 0 0 4a2 2 0 0 0 0-4m-7 1a1 1 0 1 1 0 2a1 1 0 0 1 0-2m7 0a1 1 0 1 1 0 2a1 1 0 0 1 0-2" />
+              </svg></a>
+          </div>
+          <div class="user-icon">
+            <a class="nav-link text-white" href="loginpage.html"><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                height="24" viewBox="0 0 24 24">
+                <path fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                  d="M5 20v-1a7 7 0 0 1 7-7v0a7 7 0 0 1 7 7v1m-7-8a4 4 0 1 0 0-8a4 4 0 0 0 0 8" />
+              </svg></a>
+          </div>
         </div>
-        </div>
-    </nav>
-    <div class="login-background">
-        <img src="img/oraimo-appliances-1128-1.webp" alt="">
+      </div>
     </div>
-    <div class="login-form">
+  </nav>
+
+  <div class="login-background">
+    <img src="img/oraimo-appliances-1128-1.webp" alt="oraimo background">
+  </div>
+
+  <div class="login-form">
     <div class="login-page">
-        <h1>Log into Your oraimo Account</h1>
-        <p>Email Address</p>
+      <h1>Log into Your oraimo Account</h1>
+      <form id="loginForm">
+        <div class="mb-4">
+          <p class="label-text">Email Address</p>
+          <input type="email" id="email" name="email" placeholder="Enter your email" required>
+        </div>
         <hr>
-        <p>Password</p>
+        <div class="mb-4">
+          <p class="label-text">Password</p>
+          <input type="password" id="password" name="password" placeholder="Enter your password" required>
+        </div>
         <hr>
-        <span>Forgot your password?Reset it ></span><br>
+        <div class="info-row">
+          <a href="#">Forgot your password? Reset it ></a>
+          <span>Don't have an account? <a href="register.html">Create one ></a></span>
+        </div>
         <div class="btn-login">
-            <button><a href="">Login</a></button><br>
-            <span>Don't have an account? Create one ></span>
-        </div><br>
+          <button type="button" onclick="handleLogin(event)">Login</button>
+        </div>
         <div class="gifts">
-            <img src="img/icon-gift.svg" alt="">
-            <span>Register & Subscribe for 600 Points Bonus!</span>
+          <img src="img/icon-gift.svg" alt="gift icon" width="24" height="24">
+          <span>Register & Subscribe for 600 Points Bonus!</span>
         </div>
         <div class="sign-facebook">
-            <button>
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 256 256">
-                    <path fill="#1877f2"
-                        d="M256 128C256 57.308 198.692 0 128 0S0 57.308 0 128c0 63.888 46.808 116.843 108 126.445V165H75.5v-37H108V99.8c0-32.08 19.11-49.8 48.348-49.8C170.352 50 185 52.5 185 52.5V84h-16.14C152.959 84 148 93.867 148 103.99V128h35.5l-5.675 37H148v89.445c61.192-9.602 108-62.556 108-126.445" />
-                    <path fill="#fff"
-                        d="m177.825 165l5.675-37H148v-24.01C148 93.866 152.959 84 168.86 84H185V52.5S170.352 50 156.347 50C127.11 50 108 67.72 108 99.8V128H75.5v37H108v89.445A129 129 0 0 0 128 256a129 129 0 0 0 20-1.555V165z" />
-                </svg>
-                <span>Sign In with Facebook</span>
-            </button>
+          <button type="button" class="sign-button" onclick="signinWithFacebook()">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 256 256">
+              <path fill="#1877f2"
+                d="M256 128C256 57.308 198.692 0 128 0S0 57.308 0 128c0 63.888 46.808 116.843 108 126.445V165H75.5v-37H108V99.8c0-32.08 19.11-49.8 48.348-49.8C170.352 50 185 52.5 185 52.5V84h-16.14C152.959 84 148 93.867 148 103.99V128h35.5l-5.675 37H148v89.445c61.192-9.602 108-62.556 108-126.445" />
+              <path fill="#fff"
+                d="m177.825 165l5.675-37H148v-24.01C148 93.866 152.959 84 168.86 84H185V52.5S170.352 50 156.347 50C127.11 50 108 67.72 108 99.8V128H75.5v37H108v89.445A129 129 0 0 0 128 256a129 129 0 0 0 20-1.555V165z" />
+            </svg>
+            Sign In with Facebook
+          </button>
         </div>
         <div class="sign-google">
-            <button>
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 16 16">
-                    <g fill="none" fill-rule="evenodd" clip-rule="evenodd">
-                        <path fill="#f44336"
-                            d="M7.209 1.061c.725-.081 1.154-.081 1.933 0a6.57 6.57 0 0 1 3.65 1.82a100 100 0 0 0-1.986 1.93q-1.876-1.59-4.188-.734q-1.696.78-2.362 2.528a78 78 0 0 1-2.148-1.658a.26.26 0 0 0-.16-.027q1.683-3.245 5.26-3.86"
-                            opacity="0.987" />
-                        <path fill="#ffc107"
-                            d="M1.946 4.92q.085-.013.161.027a78 78 0 0 0 2.148 1.658A7.6 7.6 0 0 0 4.04 7.99q.037.678.215 1.331L2 11.116Q.527 8.038 1.946 4.92"
-                            opacity="0.997" />
-                        <path fill="#448aff"
-                            d="M12.685 13.29a26 26 0 0 0-2.202-1.74q1.15-.812 1.396-2.228H8.122V6.713q3.25-.027 6.497.055q.616 3.345-1.423 6.032a7 7 0 0 1-.51.49"
-                            opacity="0.999" />
-                        <path fill="#43a047"
-                            d="M4.255 9.322q1.23 3.057 4.51 2.854a3.94 3.94 0 0 0 1.718-.626q1.148.812 2.202 1.74a6.62 6.62 0 0 1-4.027 1.684a6.4 6.4 0 0 1-1.02 0Q3.82 14.524 2 11.116z"
-                            opacity="0.993" />
-                    </g>
-                </svg>
-                <span>Sign in with Google</span>
-            </button>
+          <button type="button" class="sign-button" onclick="signWithGoogle(event)">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 16 16">
+              <g fill="none" fill-rule="evenodd" clip-rule="evenodd">
+                <path fill="#f44336"
+                  d="M7.209 1.061c.725-.081 1.154-.081 1.933 0a6.57 6.57 0 0 1 3.65 1.82a100 100 0 0 0-1.986 1.93q-1.876-1.59-4.188-.734q-1.696.78-2.362 2.528a78 78 0 0 1-2.148-1.658a.26.26 0 0 0-.16-.027q1.683-3.245 5.26-3.86"
+                  opacity="0.987" />
+                <path fill="#ffc107"
+                  d="M1.946 4.92q.085-.013.161.027a78 78 0 0 0 2.148 1.658A7.6 7.6 0 0 0 4.04 7.99q.037.678.215 1.331L2 11.116Q.527 8.038 1.946 4.92"
+                  opacity="0.997" />
+                <path fill="#448aff"
+                  d="M12.685 13.29a26 26 0 0 0-2.202-1.74q1.15-.812 1.396-2.228H8.122V6.713q3.25-.027 6.497.055q.616 3.345-1.423 6.032a7 7 0 0 1-.51.49"
+                  opacity="0.999" />
+                <path fill="#43a047"
+                  d="M4.255 9.322q1.23 3.057 4.51 2.854a3.94 3.94 0 0 0 1.718-.626q1.148.812 2.202 1.74a6.62 6.62 0 0 1-4.027 1.684a6.4 6.4 0 0 1-1.02 0Q3.82 14.524 2 11.116z"
+                  opacity="0.993" />
+              </g>
+            </svg>
+            Sign in with Google
+          </button>
         </div>
+      </form>
     </div>
-    </div>
-    <!-- footer -->
- <div class="foot-group">
-<footer class="footer-navbar bg-dark mt-5">
-         <h2 style="color: white; font-size: 16px;margin-left: 80px;">FOLLOW US</h2>
-        <div class="foot-nav">
-          <ul class="foot-contact-link d-flex gap-4 ms-5">
-            <li><a href=""><img src="img/icon-instagram-white (2).svg" alt=""></a></li>
-            <li><a href=""><img src="img/icon-facebook-white.svg" alt=""></a></li>
-            <li><a href=""><img src="img/icon-youtube-white.svg" alt=""></a></li>
-            <li><a href=""><img src="img/icon-twitter-white.svg" alt=""></a></li>
-            <li><a href=""><img src="img/icon-tiktok-white.svg" alt=""></a></li>
-          </ul>
-        </div>
-        <div class="foot-download" style="margin-left: 750px;margin-top: -48px;">
-            <UL class="download-app d-flex text-white gap-4">
-                <li><button><img src="img/app-store (1).svg" alt=""></button></li>
-                <li><p id="Download">Download oraimo store App <p id="access">Get access to app exclusive offer!</p></p></li>
-                <li><a href=""><img src="img/google-play-white.svg" alt=""></a></li>
-                <li><a href=""><img src="img/app-store-white.svg" alt=""></a></li>
-            </UL>
-        </div>
-        <div class="foot-head">
+  </div>
+
+  <div class="foot-group">
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-top-main">
+            <div class="footer-follow-us">
+              <h4>FOLLOW US</h4>
+              <a href="#"><img src="img/icon-instagram-white (2).svg" alt="Instagram"></a>
+              <a href="#"><img src="img/icon-facebook-white.svg" alt="Facebook"></a>
+              <a href="#"><img src="img/icon-youtube-white.svg" alt="YouTube"></a>
+              <a href="#"><img src="img/icon-twitter-white.svg" alt="Twitter"></a>
+              <a href="#"><img src="img/icon-tiktok-white.svg" alt="TikTok"></a>
+            </div>
+            <div class="footer-app-desktop">
+              <img src="img/app-store (1).svg" alt="App Store" class="footer-app-icon">
+              <div class="footer-app-words">
+                <p class="footer-app-title">Download oraimo store App</p>
+                <p class="footer-app-content">Get access to app exclusive offer!</p>
+              </div>
+              <div class="footer-app-stores">
+                <a href="#"><img src="img/google-play-white.svg" alt="Google Play"></a>
+                <a href="#"><img src="img/app-store-white.svg" alt="App Store"></a>
+              </div>
+            </div>
+          </div>
+          <div class="footer-head">
             <h2>Subscribe now and earn 500 points!</h2>
             <p>Get the Latest oraimo News and Giveaways</p>
-            <button><span>Enter your email address</span>
-           <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 512 512"><path fill="#fff" fill-rule="evenodd" d="M325.492 405.334c-5.176 36.184-36.295 64-73.91 64c-37.616 0-68.735-27.816-73.91-64ZM64 384l42.667-121.813v-48.853c0-94.294 66.773-170.667 149.333-170.667a138.7 138.7 0 0 1 33.067 6.187c69.12 15.786 116.266 89.813 116.266 170.666v42.667L448 384z"/></svg>
-            </button>
-            <h5 style="font-size: 16px;margin-top: 10px;">The field is required</h5>
-            <input type="checkbox"><span style="color: #999999; font-size: 14px;">I have read and agree to the oraimo Store</span>
-                <a href="" style="color: #999999; font-size: 14px;">Terms of use</a> 
-                <span style="color: #999999; font-size: 14px;">and </span>
-            <a href="" style="color: #999999; font-size: 14px;">Privacy Policy</a>
+            <div class="footer-head-input-group">
+              <input type="email" class="footer-head-input" placeholder="Enter your email address"
+                aria-label="Enter your email address">
+              <button type="button" class="footer-head-input-btn" aria-label="Subscribe">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+                  <path
+                    d="M325.492 405.334c-5.176 36.184-36.295 64-73.91 64c-37.616 0-68.735-27.816-73.91-64ZM64 384l42.667-121.813v-48.853c0-94.294 66.773-170.667 149.333-170.667a138.7 138.7 0 0 1 33.067 6.187c69.12 15.786 116.266 89.813 116.266 170.666v42.667L448 384z"
+                    fill="#fff" />
+                </svg>
+              </button>
+            </div>
+            <p class="footer-head-note">The field is required</p>
+            <div class="footer-head-agree">
+              <label for="agree"><input type="checkbox" id="agree"> I have read and agree to the oraimo Store</label>
+              <a href="#">Terms of use</a>
+              <span>and</span>
+              <a href="#">Privacy Policy</a>
+            </div>
+          </div>
         </div>
-        <Footer class="footer">
-            <ul class="foot-1 py-1">
-                <h3>Customer Service</h3>
-                <li><a href="">Service hours</a></li>
-                <li><a href="" style="color: white;">Monday-Friday (Excluding public holidays)</a></li>
-                <li><a href="" style="color: white;">9AM to 1PM</a></li>
-                <li><a href="" style="color: white;">2PM to 5:30PM</a></li>
-                <li><a href="" style="color: white;">Saturday 10AM to 12:30PM</a></li>
-                <li><a href="">Phone:</a></li>
-                <li><a href="" style="color: white;">070004142999</a></li>
-                <li><a href="">Email</a></li>
-                <li><a href="" style="color: white;">care.ng@oraimo.com</a></li>
-                <li><a href="" style="color: white;">deliveryissue.ng@oraimo.com（First Choice for <br>Logistics Issue）</a></li>
-                <li><a href="">WhatsApp</a></li>
-                <li><a href="" style="color: white;">+234 916 459 8060/ +234 818 642 3337</a></li>
-            </ul>
-            <ul class="foot-2 py-1">
-                <h3>About oraimo</h3>
-                <li><a href="">About Us</a></li>
-                <li><a href="">Where To Buy</a></li>
-                <li><a href="">O Club</a></li>
-                <li><a href="">Explorer Point Program</a></li>
-                <li><a href="">Blogs</a></li>
-            </ul>
-
-            <ul class="foot-3 py-1">
-                <h3>Terms</h3>
-                <li><a href="">Warranty</a></li>
-                <li><a href="">Shipping and Delivery</a></li>
-                <li><a href="">Return & Refund Policy</a></li>
-                <li><a href="">Terms & Conditions</a></li>
-                <li><a href="">Privacy Policy</a></li>
-            </ul>
-             <ul class="foot-4 py-1">
-                <h3>Get Help</h3>
-                <li><a href="">Track Orders</a></li>
-                <li><a href="">Visit Carlcare</a></li>
-                <li><a href="">contact us</a></li>
-                <li><a href="">Online Shopping Guide</a></li>
-                <li><a href="">product Authetication</a></li>
-            </ul>
-            </footer>
-            <div class="copyright">
-                <p id="logp"><img src="img/logo2.png" alt=""></p>
-                <p id="copy">© 2013-2026 oraimo Copyright.</p>
-            </div> 
+        <div class="footer row">
+          <div class="row">
+            <div class="col-12 col-md-3">
+              <h3>Customer Service</h3>
+              <ul>
+                <li><a href="#">Service hours</a></li>
+                <li><a href="#">Monday-Friday (Excluding public holidays)</a></li>
+                <li><a href="#">9AM to 1PM</a></li>
+                <li><a href="#">2PM to 5:30PM</a></li>
+                <li><a href="#">Saturday 10AM to 12:30PM</a></li>
+                <li><a href="#">Phone:</a></li>
+                <li><a href="#">070004142999</a></li>
+                <li><a href="#">Email</a></li>
+                <li><a href="#">care.ng@oraimo.com</a></li>
+                <li><a href="#">deliveryissue.ng@oraimo.com(First Choice for Logistics Issue)</a></li>
+                <li><a href="#">WhatsApp</a></li>
+                <li><a href="#">+234 916 459 8060/ +234 818 642 3337</a></li>
+              </ul>
+            </div>
+            <div class="col-6 col-md-3">
+              <h3>About oraimo</h3>
+              <ul>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Where To Buy</a></li>
+                <li><a href="#">O Club</a></li>
+                <li><a href="#">Explorer Point Program</a></li>
+                <li><a href="#">Blogs</a></li>
+              </ul>
+            </div>
+            <div class="col-6 col-md-3">
+              <h3>Terms</h3>
+              <ul>
+                <li><a href="#">Warranty</a></li>
+                <li><a href="#">Shipping and Delivery</a></li>
+                <li><a href="#">Return & Refund Policy</a></li>
+                <li><a href="#">Terms & Conditions</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+              </ul>
+            </div>
+            <div class="col-6 col-md-3">
+              <h3>Get Help</h3>
+              <ul>
+                <li><a href="#">Track Orders</a></li>
+                <li><a href="#">Visit Carlcare</a></li>
+                <li><a href="#">Contact us</a></li>
+                <li><a href="#">Online Shopping Guide</a></li>
+                <li><a href="#">Product Authentication</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="copyright mt-4">
+            <p><img src="img/logo2.png" alt="oraimo logo"></p>
+            <p>� 2013-2026 oraimo Copyright.</p>
+          </div>
     </footer>
-    </div>
+  </div>
+  <!-- Firebase & Authentication Scripts -->
+  <script type="module">
+    // 1. Import Firebase SDKs
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-app.js";
+    import { getAuth, signInWithEmailAndPassword, signInWithPopup, GoogleAuthProvider, FacebookAuthProvider } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-auth.js";
+
+    // 2. Your web app's Firebase configuration
+    const firebaseConfig = {
+      apiKey: "AIzaSyCGX9Rp_JoJVS3gSst2FBbbwWlzVeBMMvc",
+      authDomain: "signup-17e5e.firebaseapp.com",
+      projectId: "signup-17e5e",
+      storageBucket: "signup-17e5e.firebasestorage.app",
+      messagingSenderId: "447705193423",
+      appId: "1:447705193423:web:19b6ebe7936e4a6a8350ba"
+    };
+
+    // 3. Initialize Firebase
+    const app = initializeApp(firebaseConfig);
+    const auth = getAuth();
+    const provider = new GoogleAuthProvider();
+
+    // 4. Toast Utility Function
+    function toast(info, bgColor) {
+      console.log("Toast called:", info);
+      Toastify({
+        text: info,
+        duration: 3000,
+        close: true,
+        gravity: "top",
+        position: "center",
+        stopOnFocus: true,
+        style: {
+          background: bgColor || "linear-gradient(to right, #00b09b, #96c93d)",
+          color: '#fff',
+          fontSize: '1rem',
+          borderRadius: '10px'
+        }
+      }).showToast();
+    }
+
+    // 5. Submit Handler Function
+    const handleLogin = (event) => {
+      // Prevent actual form submission / page reload
+      if (event) event.preventDefault();
+
+      const email = document.getElementById("email").value.trim();
+      const password = document.getElementById("password").value;
+
+      console.log("Attempting login for:", email);
+
+      if (email === "" || password === "") {
+        console.log("Empty input fields detected");
+        toast('Please fill in all fields!', '#f00');
+        return;
+      }
+
+      // Execute Firebase Authentication using modular API
+      signInWithEmailAndPassword(auth, email, password)
+        .then((userCredential) => {
+          const user = userCredential.user;
+          console.log("Login successful:", user);
+          toast('Login Successful! Redirecting...', 'linear-gradient(to right, #00b09b, #96c93d)');
+
+          setTimeout(() => {
+            window.location.href = "dashboard.html";
+          }, 1500);
+        })
+        .catch((error) => {
+          console.error("Login error code:", error.code, "Message:", error.message);
+
+          // Friendly error mapping
+          let friendlyMessage = error.message;
+          if (error.code === 'auth/invalid-credential') {
+            friendlyMessage = "Invalid email or password. Please try again.";
+          } else if (error.code === 'auth/invalid-email') {
+            friendlyMessage = "Please enter a valid email address.";
+
+          }
+
+          toast(friendlyMessage, '#f44336');
+        });
+    };
+    const signWithGoogle = (event) => {
+      if (event) event.preventDefault();
+      signInWithPopup(auth, provider)
+        .then((result) => {
+          const credential = GoogleAuthProvider.credentialFromResult(result);
+          const token = credential.accessToken;
+          const user = result.user;
+          setTimeout(() => {
+            window.location.href = 'dashboard.html'
+          }, 1500);
 
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
-        crossorigin="anonymous"></script>
+        }).catch((error) => {
+          const errorCode = error.code;
+          const errorMessage = error.message;
+          const email = error.customData.email;
+          const credential = GoogleAuthProvider.credentialFromError(error);
+          console.log(errorCode);
+          console.log(errorMessage);
+          console.error("Firebase Google Error Code:", errorCode); // Keep for your debugging
+          let friendlyMessage = errorMessage
+
+          switch (errorCode) {
+            case 'auth/popup-closed-by-user':
+              friendlyMessage = "Sign-in was cancelled because the login window was closed."
+              break;
+            case 'auth/cancelled-popup-request':
+              friendlyMessage = "Sign-in process was interrupted. Please try again."
+              break;
+            case 'auth/popup-blocked':
+              friendlyMessage = "The sign-in popup was blocked by your browser. Please enable popups for this site."
+              break;
+            case 'auth/network-request-failed':
+              friendlyMessage = "Network connection lost. Please check your internet and try again."
+              break;
+            default:
+              friendlyMessage = "Failed to sign in with Google. Please try again."
+              break;
+
+              toast(friendlyMessage, '#f44336');
+          }
+        });
+
+
+    }
+    const signinWithFacebook = (event) => {
+      if (event) event.preventDefault();
+      const provider = new FacebookAuthProvider();
+
+      signInWithPopup(auth, provider)
+        .then((result) => {
+          // The signed-in user info.
+          const user = result.user;
+
+          // This gives you a Facebook Access Token. You can use it to access the Facebook API.
+          const credential = FacebookAuthProvider.credentialFromResult(result);
+          const accessToken = credential.accessToken;
+           setTimeout(() => {
+            window.location.href = 'dashboard.htm'
+          }, 1500);
+
+          // IdP data available using getAdditionalUserInfo(result)
+          // ...
+        })
+        .catch((error) => {
+          // Handle Errors here.
+          const errorCode = error.code;
+          const errorMessage = error.message;
+          // The email of the user's account used.
+          const email = error.customData.email;
+          // The AuthCredential type that was used.
+          const credential = FacebookAuthProvider.credentialFromError(error);
+          let userMessage = "Something went wrong. Please try again.";
+
+  switch (errorCode) {
+    case 'auth/account-exists-with-different-credential':
+      userMessage = "An account already exists with this email. Please sign in using your original method (e.g., Google or Password).";
+      // Optional: you can fetch the error.customData.email here to link the accounts
+      break;
+      
+    case 'auth/popup-closed-by-user':
+      userMessage = "Login window closed before completion. Please try again.";
+      break;
+      
+    case 'auth/cancelled-popup-request':
+      userMessage = "Please wait a moment before clicking sign-in again.";
+      break;
+      
+    case 'auth/operation-not-allowed':
+      userMessage = "Facebook login is currently disabled. Please contact support.";
+      break;
+      
+    case 'auth/network-request-failed':
+      userMessage = "Network error. Please check your internet connection.";
+      break;
+      
+    default:
+      userMessage = errorMessage; // Fallback to Firebase's default message
+  }
+
+  // Display the friendly message to the user (e.g., using an alert or UI toast)
+  alert(userMessage); 
+  console.error(`Firebase Auth Error [${errorCode}]:`, errorMessage);
+        });
+    }
+
+
+    // 6. Explicitly attach to the window object so onclick="..." can see it
+    window.handleLogin = handleLogin;
+    window.signWithGoogle = signWithGoogle
+    window.signinWithFacebook = signinWithFacebook
+  </script>
 </body>
 
 </html>

@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap 5.3.3 Stable -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Toastify CSS -->
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+    <link rel="stylesheet" href="dash.css">
+</head>
+
+<body>
+    <div class="header-marquee bg-dark position-relative text-white p-3">
+        <marquee behavior="" direction="">For COD orders exceeding 100,000 Naira, we will contact you for PREPAYMENT.
+            Please
+            be available to answer our call. Thanks for your support.</marquee>
+    </div>
+    <nav class="navbar navbar-expand-lg bg-dark navbar-dark">
+        <div class="container-fluid ms-5">
+            <a class="navbar-brand" href="landing.html"><img src="img/logo.png" alt="oraimo logo"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+                aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link active text-white" aria-current="page" href="index.html">Daily Deals <img
+                                src="img/mark.png" alt="mark" width="12%"></a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">Products</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Power</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="power-bank.html">Power Bank</a></li>
+                            <li><a class="dropdown-item" href="#">Power Station</a></li>
+                            <li><a class="dropdown-item" href="wall-charger.html">Wall Charges</a></li>
+                            <li><a class="dropdown-item" href="#">Car Charges</a></li>
+                            <li><a class="dropdown-item" href="#">Cables</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">Hot and New</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Best Seller</a></li>
+                            <li><a class="dropdown-item" href="#">New Arrival</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">Supports</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Track orders</a></li>
+                            <li><a class="dropdown-item mt-1" href="#">visit Carlcare</a></li>
+                            <li><a class="dropdown-item" href="#">Product Authentication</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <div class="user-cart d-flex ms-auto align-items-center">
+                    <div class="app dropdown">
+                        <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false"><img src="img/icon-app.svg" alt="app icon"></a>
+                        <ul class="dropdown-menu p-2">
+                            <li><a class="dropdown-item" href="#"><img src="img/download-app-qrcode.jpg" alt="qrcode"
+                                        style="width: 100px; height: 100px;"></a></li>
+                            <li><a class="dropdown-item" href="#"><img src="img/google-play-black.svg" alt="google play"
+                                        style="width: 100px;"></a></li>
+                            <li><a class="dropdown-item" href="#"><img src="img/app-store-black.svg" alt="app store"
+                                        style="width: 100px;"></a></li>
+                        </ul>
+                    </div>
+                    <div class="search">
+                        <a class="nav-link text-white" href="#"><svg xmlns="http://www.w3.org/2000/svg" width="24"
+                                height="24" viewBox="0 0 24 24">
+                                <path fill="#fff" fill-rule="evenodd"
+                                    d="m16.622 15.172l4.244 4.244l-1.414 1.415l-4.24-4.24a7 7 0 1 1 1.41-1.42zM16 11a5 5 0 1 0-10 0a5 5 0 0 0 10 0" />
+                            </svg></a>
+                    </div>
+                    <div class="cart">
+                        <a class="nav-link text-white" href="cart.html"><svg xmlns="http://www.w3.org/2000/svg"
+                                width="16" height="16" viewBox="0 0 16 16">
+                                <path fill="#fff"
+                                    d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .491.592l-1.5 8A.5.5 0 0 1 13 12H4a.5.5 0 0 1-.491-.408L2.01 3.607L1.61 2H.5a.5.5 0 0 1-.5-.5M3.102 4l1.313 7h8.17l1.313-7zM5 12a2 2 0 1 0 0 4a2 2 0 0 0 0-4m7 0a2 2 0 1 0 0 4a2 2 0 0 0 0-4m-7 1a1 1 0 1 1 0 2a1 1 0 0 1 0-2m7 0a1 1 0 1 1 0 2a1 1 0 0 1 0-2" />
+                            </svg></a>
+                    </div>
+                    <div class="user-icon">
+                        <a class="nav-link text-white" href="loginpage.html"><svg xmlns="http://www.w3.org/2000/svg"
+                                width="24" height="24" viewBox="0 0 24 24">
+                                <path fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke-width="1.5"
+                                    d="M5 20v-1a7 7 0 0 1 7-7v0a7 7 0 0 1 7 7v1m-7-8a4 4 0 1 0 0-8a4 4 0 0 0 0 8" />
+                            </svg></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="dashboard-wrapper">
+    <div class="dashboard-container">
+        <h1>Dashboard</h1>
+        <h2>Welcome, <span id="welcome-name">Loading...</span>!</h2>
+
+        <hr>
+
+        <h3>Your Profile Details:</h3>
+        <p><strong>Name:</strong> <span id="profile-name">...</span></p>
+        <p><strong>Username:</strong> <span id="profile-username">...</span></p>
+        <p><strong>Email:</strong> <span id="profile-email">...</span></p>
+
+        <button id="logout-btn">Log Out</button>
+        <div id="error-display" class="error-msg"></div>
+    </div>
+</div>
+
+        <div class="static-img-wrap"><a href=""><img src="img/icon-robot.svg" alt="Robot Helper"></a></div>
+
+    <div class="foot-group">
+        <footer class="site-footer">
+            <div class="container">
+                <div class="footer-top">
+                    <div class="footer-top-main">
+                        <div class="footer-follow-us">
+                            <h4>FOLLOW US</h4>
+                            <a href="#"><img src="img/icon-instagram-white (2).svg" alt="Instagram"></a>
+                            <a href="#"><img src="img/icon-facebook-white.svg" alt="Facebook"></a>
+                            <a href="#"><img src="img/icon-youtube-white.svg" alt="YouTube"></a>
+                            <a href="#"><img src="img/icon-twitter-white.svg" alt="Twitter"></a>
+                            <a href="#"><img src="img/icon-tiktok-white.svg" alt="TikTok"></a>
+                        </div>
+                        <div class="footer-app-desktop">
+                            <img src="img/app-store (1).svg" alt="App Store" class="footer-app-icon">
+                            <div class="footer-app-words">
+                                <p class="footer-app-title">Download oraimo store App</p>
+                                <p class="footer-app-content">Get access to app exclusive offer!</p>
+                            </div>
+                            <div class="footer-app-stores">
+                                <a href="#"><img src="img/google-play-white.svg" alt="Google Play"></a>
+                                <a href="#"><img src="img/app-store-white.svg" alt="App Store"></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="footer-head">
+                        <h2>Subscribe now and earn 500 points!</h2>
+                        <p>Get the Latest oraimo News and Giveaways</p>
+                        <div class="footer-head-input-group">
+                            <input type="email" class="footer-head-input" placeholder="Enter your email address"
+                                aria-label="Enter your email address">
+                            <button type="button" class="footer-head-input-btn" aria-label="Subscribe">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+                                    <path
+                                        d="M325.492 405.334c-5.176 36.184-36.295 64-73.91 64c-37.616 0-68.735-27.816-73.91-64ZM64 384l42.667-121.813v-48.853c0-94.294 66.773-170.667 149.333-170.667a138.7 138.7 0 0 1 33.067 6.187c69.12 15.786 116.266 89.813 116.266 170.666v42.667L448 384z"
+                                        fill="#fff" />
+                                </svg>
+                            </button>
+                        </div>
+                        <p class="footer-head-note">The field is required</p>
+                        <div class="footer-head-agree">
+                            <label for="agree"><input type="checkbox" id="agree"> I have read and agree to the oraimo
+                                Store</label>
+                            <a href="#">Terms of use</a>
+                            <span>and</span>
+                            <a href="#">Privacy Policy</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer row">
+                    <div class="row">
+                        <div class="col-12 col-md-3">
+                            <h3>Customer Service</h3>
+                            <ul>
+                                <li><a href="#">Service hours</a></li>
+                                <li><a href="#">Monday-Friday (Excluding public holidays)</a></li>
+                                <li><a href="#">9AM to 1PM</a></li>
+                                <li><a href="#">2PM to 5:30PM</a></li>
+                                <li><a href="#">Saturday 10AM to 12:30PM</a></li>
+                                <li><a href="#">Phone:</a></li>
+                                <li><a href="#">070004142999</a></li>
+                                <li><a href="#">Email</a></li>
+                                <li><a href="#">care.ng@oraimo.com</a></li>
+                                <li><a href="#">deliveryissue.ng@oraimo.com（First Choice for Logistics Issue）</a></li>
+                                <li><a href="#">WhatsApp</a></li>
+                                <li><a href="#">+234 916 459 8060/ +234 818 642 3337</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <h3>About oraimo</h3>
+                            <ul>
+                                <li><a href="#">About Us</a></li>
+                                <li><a href="#">Where To Buy</a></li>
+                                <li><a href="#">O Club</a></li>
+                                <li><a href="#">Explorer Point Program</a></li>
+                                <li><a href="#">Blogs</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <h3>Terms</h3>
+                            <ul>
+                                <li><a href="#">Warranty</a></li>
+                                <li><a href="#">Shipping and Delivery</a></li>
+                                <li><a href="#">Return & Refund Policy</a></li>
+                                <li><a href="#">Terms & Conditions</a></li>
+                                <li><a href="#">Privacy Policy</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <h3>Get Help</h3>
+                            <ul>
+                                <li><a href="#">Track Orders</a></li>
+                                <li><a href="#">Visit Carlcare</a></li>
+                                <li><a href="#">Contact us</a></li>
+                                <li><a href="#">Online Shopping Guide</a></li>
+                                <li><a href="#">Product Authentication</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="copyright mt-4">
+                        <p><img src="img/logo2.png" alt="oraimo logo"></p>
+                        <p>© 2013-2026 oraimo Copyright.</p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Bootstrap JS Bundle link -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-app.js";
+        import { getAuth, onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-auth.js";
+        import { getDatabase, ref, get, set, onValue } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-database.js";
+
+        const firebaseConfig = {
+            apiKey: "AIzaSyCGX9Rp_JoJVS3gSst2FBbbwWlzVeBMMvc",
+            authDomain: "signup-17e5e.firebaseapp.com",
+            projectId: "signup-17e5e",
+            storageBucket: "signup-17e5e.firebasestorage.app",
+            databaseURL: "https://signup-17e5e-default-rtdb.firebaseio.com",
+            messagingSenderId: "447705193423",
+            appId: "1:447705193423:web:19b6ebe7936e4a6a8350ba"
+        };
+
+        const app = initializeApp(firebaseConfig);
+        const auth = getAuth(app);
+        const db = getDatabase(app);
+
+        // UI Element References
+        const welcomeName = document.getElementById('welcome-name');
+        const profileName = document.getElementById('profile-name');
+        const profileUsername = document.getElementById('profile-username');
+        const profileEmail = document.getElementById('profile-email');
+        const logoutBtn = document.getElementById('logout-btn');
+        const errorDisplay = document.getElementById('error-display');
+
+        function handleDbError(error) {
+            console.error("Database Error:", error);
+            if (error.code === "PERMISSION_DENIED") {
+                errorDisplay.innerText = "Error: Access denied. Please ensure you are logged in and Firebase Realtime Database Rules allow reads/writes.";
+            } else {
+                errorDisplay.innerText = `Database Error: ${error.message}`;
+            }
+        }
+
+        // Auth State Listener
+        onAuthStateChanged(auth, async (user) => {
+            if (user) {
+                const userId = user.uid;
+                const email = user.email;
+                const fallbackUsername = email ? email.split('@')[0] : "User";
+                const fallbackName = user.displayName || fallbackUsername;
+
+                const userRef = ref(db, `users/${userId}`);
+
+                try {
+                    // Check once if the user exists first to prevent infinite initialization loops
+                    const snapshot = await get(userRef);
+
+                    if (!snapshot.exists()) {
+                        // First time login: explicitly write data
+                        await set(userRef, {
+                            name: fallbackName,
+                            username: fallbackUsername,
+                            email: email,
+                            createdAt: new Date().toISOString()
+                        });
+                    }
+
+                    // Setup real-time listener safely now that data is guaranteed to exist
+                    onValue(userRef, (snapshot) => {
+                        const data = snapshot.val();
+                        if (data) {
+                            welcomeName.innerText = data.name || "User";
+                            profileName.innerText = data.name || "N/A";
+                            profileUsername.innerText = data.username || "N/A";
+                            profileEmail.innerText = data.email || "N/A";
+                        }
+                    }, (error) => {
+                        handleDbError(error);
+                    });
+
+                } catch (error) {
+                    handleDbError(error);
+                }
+
+            } else {
+                // No user signed in. Redirect to login.
+                window.location.href = 'index.html';
+            }
+        });
+
+        // Logout Event Listener
+        logoutBtn.addEventListener('click', () => {
+            signOut(auth).then(() => {
+                window.location.href = 'index.html';
+            }).catch((error) => {
+                errorDisplay.innerText = "Error logging out: " + error.message;
+            });
+        });
+    </script>
+</body>
+
+</html>

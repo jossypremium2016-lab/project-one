@@ -1,0 +1,30 @@
+{
+  "hosting": {
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      "**/.firebaserc",
+      "**/.*",
+      "**/node_modules/**",
+      "note",
+      "**/*.exe",
+      "**/*.bat",
+      "**/*.msi",
+      "**/*.cmd",
+      "**/*.ps1",
+      "img/Downloads/**"
+    ],
+    "headers": [
+      {
+        "source": "**",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache"
+          }
+        ]
+      }
+    ]
+  }
+}
+

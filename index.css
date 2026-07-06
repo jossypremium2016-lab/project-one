@@ -1,0 +1,654 @@
+ * {
+     margin: 0px;
+     padding: 0px;
+     box-sizing: border-box;
+ }
+
+ .navbar-nav {
+     margin-left: 200px;
+ }
+
+ .menu-icon {
+     display: none;
+     margin-right: 70px;
+ }
+
+ .user {
+     margin-right: 20%;
+     display: flex;
+     justify-content: space-between;
+
+ }
+
+ .head-dilivery {
+     margin-top: 30px;
+     border: 1px solid black;
+     gap: 250px;
+     padding-left: 100px;
+     padding-right: 50px;
+     border-radius: 10px;
+     margin-bottom: 50px;
+ }
+
+ .head-home {
+     justify-content: space-between;
+ }
+
+ .vertical-line {
+     width: 1px;
+     height: 3750px;
+     background-color: #B2BEB5;
+     margin-left: 418px;
+     position: absolute;
+     margin-top: -408px;
+ }
+
+ .colorcheck {
+     margin-top: 40px;
+     margin-left: 220px;
+ }
+
+ .card-img1 img {
+     height: 110%;
+ }
+
+ .colors-checker {
+     background-color: #f8f8f8;
+     margin-right: 1100px;
+     border: 1px solid none;
+ }
+
+ .colorcheck input {
+     width: 30px;
+     height: 20px;
+     border: 1px solid black;
+     margin-top: 10px;
+ }
+
+ .colors input {
+     width: 30px;
+     height: 20px;
+     border: 1px solid black;
+     margin-top: 10px;
+ }
+
+ .colors label {
+     font-size: 15px;
+     margin-top: 10px;
+     font-weight: 700;
+
+ }
+
+ .range {
+     margin-top: 40px;
+     margin-left: 25px;
+     border: 1px solid none;
+     background-color: #f8f8f8;
+     margin-right: 1100px;
+     width: 24.5rem;
+     height: 10rem;
+ }
+
+ .range h3 {
+     margin-left: 20px;
+     position: relative;
+     font-size: 18px;
+     font-family: sans-serif;
+     font-weight: 600;
+     margin-top: 15px;
+ }
+
+ .range input {
+     margin-top: 40px;
+     margin-bottom: 30px;
+     width: 350px;
+     margin-left: 40px;
+ }
+
+ .shopping-group {
+     display: block;
+ }
+
+ .shop-type {
+     width: 24.5rem;
+     height: 11rem;
+     border: 1px solid none;
+     background-color: #f8f8f8;
+     margin-top: 40px;
+     margin-left: 25px;
+ }
+
+ .shop-type input {
+     width: 30px;
+     height: 20px;
+     border: 1px solid black;
+ }
+
+ .shop-type label {
+     font-size: 15px;
+     margin-top: 5px;
+     font-weight: 700;
+ }
+
+ .shop-base {
+     width: 24.5rem;
+     height: 11rem;
+     border: 1px solid none;
+     background-color: #f8f8f8;
+     margin-top: 40px;
+     margin-left: 25px;
+ }
+
+ .shop-base input {
+     width: 30px;
+     height: 20px;
+     border: 1px solid black;
+ }
+
+ .shop-base label {
+     font-size: 15px;
+     margin-top: 5px;
+     font-weight: 700;
+ }
+
+ .shop-version {
+     width: 24.5rem;
+     height: 11rem;
+     border: 1px solid none;
+     background-color: #f8f8f8;
+     margin-top: 40px;
+     margin-left: 25px;
+ }
+
+ .shop-version input {
+     width: 30px;
+     height: 20px;
+     border: 1px solid black;
+ }
+
+ .shop-version label {
+     font-size: 15px;
+     margin-top: 5px;
+     font-weight: 700;
+ }
+
+ .card {
+     width: 20rem;
+     height: 20rem;
+     background-color: #f8f8f8;
+     margin: -15px 20px;
+
+
+ }
+
+ .card-body b {
+     font-size: 12px;
+     font-weight: 400;
+
+ }
+
+ .btn-hover {
+     display: none;
+
+ }
+
+ .add-to-cart {
+     display: none;
+ }
+
+ .card-title marquee {
+     font-size: 18px;
+     margin-top: -20px;
+ }
+
+ .card-body {
+     margin-top: 300px;
+
+ }
+
+ .row {
+     padding: 0px 3px;
+     justify-content: space-evenly;
+     margin-top: -1200px;
+     margin-top: 120px;
+
+ }
+
+ .card-body h5 {
+     font-size: larger;
+     margin-top: 13px;
+     position: relative;
+
+ }
+
+ .card-img-top {
+     position: absolute;
+     width: 19vw;
+     margin-top: 30px;
+ }
+
+ .btn-star {
+     margin-right: 120px;
+     position: absolute;
+     background-color: #afef5c;
+ }
+
+ .Products {
+     margin-left: 450px;
+     margin-right: 40px;
+     border: 1px solid none;
+     margin-top: -1300px;
+ }
+
+ .Products-2 {
+     display: flex;
+     margin-top: 480px;
+     position: absolute;
+     margin-right: 620px;
+     margin-left: 50px;
+
+ }
+
+ .Products-3 {
+     display: flex;
+     margin-top: 950px;
+     position: absolute;
+     margin-right: 620px;
+     margin-left: 50px;
+
+ }
+
+ .Products-4 {
+     display: flex;
+     margin-top: 1400px;
+     position: absolute;
+     margin-right: 620px;
+     margin-left: 50px;
+ }
+
+ .Products-5 {
+     display: flex;
+     margin-top: 1860px;
+     position: absolute;
+     margin-right: 620px;
+     margin-left: 50px;
+ }
+
+ .Products-6 {
+     display: flex;
+     margin-top: 2310px;
+     position: absolute;
+     margin-right: 620px;
+     margin-left: 50px;
+ }
+
+ .Products-7 {
+     display: flex;
+     margin-top: 2780px;
+     position: absolute;
+     margin-right: 620px;
+     margin-left: 50px;
+ }
+
+ .Products-8 {
+     display: flex;
+     margin-top: 3240px;
+     position: absolute;
+     margin-right: 620px;
+     margin-left: 50px;
+ }
+
+ #download {
+     font-size: 22px;
+ }
+
+ #access {
+     margin-top: -18px;
+ }
+
+ .download-app li {
+     list-style: none;
+ }
+
+ .foot-head {
+     display: block;
+     justify-content: space-between;
+     color: white;
+     text-align: center;
+     margin-top: 50px;
+ }
+
+ .foot-head h2 {
+     font-size: 33px;
+     font-weight: 600;
+ }
+
+ .foot-head p {
+     font-size: 20px;
+     font-weight: 300;
+ }
+
+ .foot-head button {
+     padding: 25px 260px;
+     position: relative;
+     border: 1px solid white;
+     border-radius: 20px;
+
+ }
+
+ .foot-head button span {
+     position: absolute;
+     margin-left: -240px;
+     font-weight: 150;
+     margin-top: -15px;
+
+
+ }
+
+ .foot-head button svg {
+     position: absolute;
+     margin-left: 210px;
+     margin-top: -25px;
+     border: 1px solid white;
+     background-color: black;
+     border-radius: 0 20px 20px 0;
+
+
+ }
+
+ .foot-group {
+     margin-top: 3450px;
+     width: 94rem;
+     height: 15rem;
+     margin-left: -445px;
+     object-fit: cover;
+
+ }
+
+ .footer {
+     display: flex;
+     justify-content: space-between;
+     padding: 20px 10px;
+ }
+
+ .footer h3 {
+     color: white;
+ }
+
+ .foot-1 {
+     display: block;
+     position: relative;
+     margin-left: 35px;
+
+ }
+
+ .foot-1 li a {
+     color: #999999;
+     ;
+     text-decoration: none;
+     font-size: 14px;
+     font-weight: 400;
+     font-family: sans-serif;
+ }
+
+ .foot-1 li {
+     list-style: none;
+     padding: 10px
+ }
+
+ .foot-2 {
+     display: block;
+     position: absolute;
+     margin-left: 400px;
+
+
+ }
+
+ .foot-2 li a {
+     color: #999999;
+     ;
+     text-decoration: none;
+     font-size: 14px;
+     font-weight: 400;
+     font-family: sans-serif;
+ }
+
+ .foot-2 li {
+     list-style: none;
+     padding: 10px
+ }
+
+ .foot-3 {
+     display: block;
+     position: absolute;
+     margin-left: 700px;
+
+
+ }
+
+ .foot-3 li a {
+     color:
+         #999999;
+     text-decoration: none;
+     font-size: 14px;
+     font-weight: 400;
+     font-family: sans-serif;
+ }
+
+ .foot-3 li {
+     list-style: none;
+     padding: 10px
+ }
+
+ .foot-4 {
+     display: block;
+     position: absolute;
+     margin-left: 1000px;
+
+ }
+
+ .foot-4 li a {
+     color: #999999;
+     text-decoration: none;
+     font-size: 14px;
+     font-weight: 400;
+     font-family: sans-serif;
+ }
+
+ .foot-4 li {
+     list-style: none;
+     padding: 10px
+ }
+
+ .copyright {
+     text-align: center;
+ }
+
+ #logo {
+     color: white;
+ }
+
+ #copy {
+     color: white;
+ }
+
+ .stike-through {
+     text-decoration: line-through;
+     font-size: 11px;
+ }
+
+ .card-body h5 a {
+     color: black;
+ }
+
+ /* RWD */
+ @media screen and (max-width:480px) {
+     .menu-icon {
+         display: block;
+         margin-left: 180px;
+         margin-top: -30px;
+     }
+
+     .nav-item {
+         display: none;
+     }
+
+     .app {
+         display: none;
+     }
+
+     .search {
+         display: none;
+     }
+
+     .user-icon {
+         display: none;
+     }
+
+     .cart {
+         display: none;
+     }
+
+     .navbar-brand img {
+         max-width: 120px;
+         height: auto;
+         margin-left: -40px;
+     }
+
+     .head-dilivery {
+         padding: 5px 10px;
+         flex-wrap: wrap;
+         gap: 15px;
+
+     }
+
+     .head-home {
+         flex-wrap: wrap;
+     }
+
+     .head-sort {
+         display: block;
+     }
+
+     .Sort {
+         margin-left: 200px;
+         margin-top: -30px;
+     }
+
+     .btn-group {
+         margin-left: -200px;
+         margin-top: 20px;
+         margin-bottom: 10px;
+
+     }
+
+     .colors-checker {
+         margin-right: 500px;
+
+     }
+
+     .colors label {
+         margin-left: 20px;
+         margin-top: -50px;
+         font-size: 16px;
+     }
+
+     .colorcheck {
+         margin-left: 200px;
+
+     }
+
+     .shop-type {
+         margin-bottom: 50px;
+         width: 100%;
+         height: auto;
+         margin-top: 40px;
+         margin-left: 25px;
+     }
+
+     .shopping-group {
+         gap: 10PX;
+         margin-bottom: 100px;
+
+     }
+
+     .card {
+         margin: 60px 20px 60px 25px;
+         width: 90vw;
+
+
+     }
+
+     .card-img-top {
+         /* margin-top: 4%; */
+         margin-left: 15%;
+         width: 60vw;
+         height: 20vh;
+
+     }
+
+     .card-body b {
+         font-size: 11px;
+         font-weight: 400;
+     }
+
+     .card-title marquee {
+         font-size: 15px;
+     }
+
+     .card-body {
+         margin-top: 290px;
+     }
+
+     .row {
+         padding: 0px 10px;
+     }
+
+     .foot-group {
+         margin-top: 3450px;
+         width: 94rem;
+         height: 15rem;
+         margin-left: -445px;
+         object-fit: cover;
+     }
+
+
+
+
+     .Products {
+         flex-wrap: wrap;
+         margin-left: 450px;
+         margin-right: 40px;
+         margin-top: 200px;
+
+     }
+
+     .Products-2 {
+         display: block;
+     }
+
+     .Products-3 {
+         display: block;
+     }
+
+     .Products-4 {
+         display: block;
+     }
+
+     .Products-5 {
+         display: block;
+     }
+
+     .Products-6 {
+         display: block;
+     }
+
+     .Products-7 {
+         display: block;
+     }
+
+     .Products-8 {
+         display: block;
+     }
+
+ }
